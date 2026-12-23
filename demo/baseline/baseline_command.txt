@@ -1,0 +1,3 @@
+﻿yolo predict model=yolo11n.pt source=https://ultralytics.com/images/bus.jpg imgsz=640 conf=0.25 device=cpu project=runs/baseline name=bus
+Result: 640x480 4 persons, 1 bus (223.1 ms inference); saved to runs/detect/runs/baseline/bus/bus.jpg
+Upstream version: ultralytics 8.4.254

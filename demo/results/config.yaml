@@ -1,0 +1,60 @@
+source: data/demo/highway_demo.mp4
+model: yolo11n.pt
+tracker: bytetrack.yaml
+conf: 0.25
+iou: 0.5
+imgsz: 640
+device: cpu
+classes:
+- car
+- motorcycle
+- bus
+- truck
+class_labels:
+  car: 小汽车
+  motorcycle: 摩托车
+  bus: 客车
+  truck: 货车
+counting:
+  lines:
+  - name: mainline
+    start:
+    - 0.18
+    - 0.82
+    end:
+    - 1.0
+    - 0.76
+    forward_label: 驶近
+    backward_label: 驶离
+  polygons:
+  - name: carriageway
+    points:
+    - - 0.2
+      - 0.32
+    - - 0.65
+      - 0.32
+    - - 1.0
+      - 0.62
+    - - 1.0
+      - 1.0
+    - - 0.25
+      - 1.0
+    - - 0.2
+      - 0.8
+  use_roi: true
+  min_track_hits: 3
+  count_once_per_line: true
+analytics:
+  flow_window_sec: 10.0
+  occupancy_thresholds:
+  - 0.06
+  - 0.14
+  occupancy_scale: 0.25
+output:
+  dir: outputs/demo
+  save_video: true
+  save_events: true
+  save_summary: true
+  save_windows: true
+  show_trails: true
+  show_roi: true

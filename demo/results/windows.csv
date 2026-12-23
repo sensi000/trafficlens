@@ -1,0 +1,4 @@
+﻿index,start_sec,end_sec,count,flow_per_min,occupancy_mean,level,level_label
+0,0.0,10.0,8,48.0,0.18264397081962516,congested,拥堵
+1,10.0,20.0,3,18.0,0.10206966099270494,slow,缓行
+2,20.0,30.0,3,18.0,0.09050450579316262,slow,缓行
