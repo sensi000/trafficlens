@@ -98,7 +98,7 @@
 - **时间窗分析**：窗口长度可配；输出每窗计数、换算流量、平均占用率、拥堵等级；计算峰值窗口（并列取最早）。
 - **证据链**：逐事件记录轨迹 ID、时间、车型、方向、置信度、命中帧数、越线像素/归一化坐标；标注视频为 H.264/yuv420p，可直接在浏览器播放。
 - **交互与自动化**：CLI 支持配置覆盖、无视频模式、JSON 输出；Streamlit 支持内置视频/上传视频、模型/阈值/线端点/ROI 调整、图表、下载 ZIP；支持 `?autorun=1` 复现演示。
-- **工程化**：YAML 校验、路径回退、ffmpeg 缺失时回退 OpenCV `mp4v`、可视化模块缺失时回退最小绘制器、Shell 外的 Windows UTF-8 处理、模型下载 SHA-256 校验脚本、GitHub Actions 单测。
+- **工程化**：YAML 校验、路径回退、ffmpeg 缺失时回退 OpenCV `mp4v`、可视化模块缺失时回退最小绘制器、Windows UTF-8 处理、模型下载 SHA-256 校验脚本。
 
 ## 系统架构
 
@@ -355,7 +355,7 @@ TrafficLens/
 │  └─ experiment_report.md / .docx / .pdf
 ├─ tests/                # 161 个单元/轻量集成测试
 ├─ requirements.txt, pyproject.toml, LICENSE, NOTICE
-└─ .github/workflows/tests.yml
+└─ DELIVERABLES.md       # 提交物索引
 ```
 
 > 说明：Streamlit 入口是根目录的 `app.py`；`trafficlens/` 内不重复放置。上面的树以实际提交文件为准。
