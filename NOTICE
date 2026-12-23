@@ -1,0 +1,40 @@
+TrafficLens
+Copyright (C) 2026 TrafficLens contributors
+
+TrafficLens is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version. See LICENSE for the full text.
+
+Third-party components and assets
+=================================
+1. Ultralytics YOLO (https://github.com/ultralytics/ultralytics)
+   - Used as a Python dependency (ultralytics 8.4.254) and via the YOLO11n /
+     YOLO11s COCO-pretrained weights.
+   - License: GNU Affero General Public License v3.0 (AGPL-3.0), with a
+     separate commercial Enterprise License offered by Ultralytics.
+   - YOLO11 pretrained weights are not committed to this repository; they are
+     downloaded by the user (see README / scripts/download_models.py).
+   - Because TrafficLens links against Ultralytics, the TrafficLens code is
+     distributed under AGPL-3.0 as well.
+
+2. Demo video
+   - Pexels video ID 854671, https://www.pexels.com/video/854671/ (60 s,
+     1920x1080, 25 fps). Only a 0-30 s excerpt is included as
+     data/demo/highway_demo.mp4, transcoded to 1280x720 H.264.
+   - The clip is used under the Pexels License
+     (https://www.pexels.com/license/): free to use and modify, no attribution
+     required, no selling unaltered copies, no implying endorsement. It is
+     NOT covered by the AGPL-3.0 license of TrafficLens code; it remains a
+     third-party stock asset and should be replaced for commercial use if
+     required. Source URL: https://www.pexels.com/video/854671/
+
+3. Python packages
+   - Ultralytics, PyTorch, OpenCV, NumPy, pandas, Streamlit, imageio-ffmpeg,
+     Matplotlib, python-docx, pytest, Playwright and their transitive
+     dependencies are used under their respective licenses.
+
+4. Academic references
+   - YOLO, YOLO11, ByteTrack and BoT-SORT citations are listed in
+     docs/upstream_notes.md and the experiment report. No third-party paper
+     text is redistributed.

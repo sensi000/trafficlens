@@ -1,0 +1,45 @@
+# Local environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+pip-*/
+build/
+dist/
+
+# Model weights (download with scripts/download_models.py)
+*.pt
+
+# Raw / intermediate media (demo clip and final artifacts are committed)
+assets/raw/
+assets/preview/
+runs/
+Ultralytics/
+outputs/
+!outputs/.gitkeep
+
+# Large 1080p working copies
+data/demo/*_1080p.mp4
+data/uploads/
+
+# Tool scratch directories
+.dsh-office-*/
+pytest-of-*/
+docs/report_assets/_*
+assets/_tmp/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Plaintext secrets
+.env
+*.token
+
+# Local server log (contains machine-specific URLs)
+demo/screenshots/dashboard_run.log
