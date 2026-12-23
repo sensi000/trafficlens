@@ -1,0 +1,13 @@
+run_id,run_name,error_type,gt_id,gt_class,gt_time_sec,pred_track_id,pred_class,pred_time_sec,abs_time_diff_sec,detail
+20261223-132402_baseline,baseline,FN,gt11,car,16.65,86,truck,16.36,0.29,class mismatch: same vehicle predicted as 'truck' at 16.36s (dt=0.29s)
+20261223-132402_baseline,baseline,FP,gt11,car,16.65,86,truck,16.36,0.29,class mismatch: GT gt11 is 'car' at 16.65s (dt=0.29s)
+20261223-132832_conf_0.15,conf_0.15,FN,gt11,car,16.65,79,truck,16.36,0.29,class mismatch: same vehicle predicted as 'truck' at 16.36s (dt=0.29s)
+20261223-132832_conf_0.15,conf_0.15,FP,gt11,car,16.65,79,truck,16.36,0.29,class mismatch: GT gt11 is 'car' at 16.65s (dt=0.29s)
+20261223-133025_conf_0.40,conf_0.40,FN,gt09,car,13.6,51,truck,13.52,0.08,class mismatch: same vehicle predicted as 'truck' at 13.52s (dt=0.08s)
+20261223-133025_conf_0.40,conf_0.40,FN,gt11,car,16.65,56,truck,16.36,0.29,class mismatch: same vehicle predicted as 'truck' at 16.36s (dt=0.29s)
+20261223-133025_conf_0.40,conf_0.40,FP,gt09,car,13.6,51,truck,13.52,0.08,class mismatch: GT gt09 is 'car' at 13.60s (dt=0.08s)
+20261223-133025_conf_0.40,conf_0.40,FP,gt11,car,16.65,56,truck,16.36,0.29,class mismatch: GT gt11 is 'car' at 16.65s (dt=0.29s)
+20261223-133211_botsort,botsort,FN,gt11,car,16.65,83,truck,16.36,0.29,class mismatch: same vehicle predicted as 'truck' at 16.36s (dt=0.29s)
+20261223-133211_botsort,botsort,FP,gt11,car,16.65,83,truck,16.36,0.29,class mismatch: GT gt11 is 'car' at 16.65s (dt=0.29s)
+reference_main_demo,reference_main_demo,FN,gt11,car,16.65,86,truck,16.36,0.29,class mismatch: same vehicle predicted as 'truck' at 16.36s (dt=0.29s)
+reference_main_demo,reference_main_demo,FP,gt11,car,16.65,86,truck,16.36,0.29,class mismatch: GT gt11 is 'car' at 16.65s (dt=0.29s)

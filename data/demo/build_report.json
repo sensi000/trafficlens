@@ -1,0 +1,50 @@
+{
+  "source": {
+    "path": "assets\\raw\\pexels-854671.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "reported_frames": 1501,
+    "decoded_frames": 1501,
+    "total_frames": 1501,
+    "duration_sec": 60.04,
+    "size_bytes": 35662657
+  },
+  "clip_span_sec": [
+    0.0,
+    30.0
+  ],
+  "target": {
+    "width": 1280,
+    "height": 720,
+    "fps": 25,
+    "frames": 750,
+    "codec": "H.264 (libx264, high profile)",
+    "pix_fmt": "yuv420p",
+    "audio": false,
+    "movflags": "+faststart",
+    "scale": "lanczos 3:2 full-frame, no crop"
+  },
+  "checks": {
+    "highway_demo.mp4": {
+      "width": 1280,
+      "height": 720,
+      "fps": 25.0,
+      "reported_frames": 750,
+      "decoded_frames": 750,
+      "total_frames": 750,
+      "duration_sec": 30.0,
+      "size_bytes": 12648307
+    },
+    "highway_demo_1080p.mp4": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 25.0,
+      "reported_frames": 750,
+      "decoded_frames": 750,
+      "total_frames": 750,
+      "duration_sec": 30.0,
+      "size_bytes": 17479662
+    }
+  }
+}

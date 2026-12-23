@@ -1,0 +1,6133 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "20261223-132402_baseline",
+      "run_name": "baseline",
+      "kind": "baseline",
+      "spec": {
+        "overrides": {},
+        "variable": "",
+        "value": "",
+        "baseline_value": ""
+      },
+      "model": "yolo11n.pt",
+      "conf": 0.25,
+      "iou": 0.5,
+      "tracker": "bytetrack.yaml",
+      "imgsz": 640,
+      "device": "cpu",
+      "save_video": false,
+      "frames": 750,
+      "duration_sec": 30.0,
+      "processing_sec": 99.195,
+      "processing_fps": 7.56,
+      "wall_sec": 107.392,
+      "output_dir": "outputs/eval/20261223-132402_baseline",
+      "config_path": "configs/eval/baseline.yaml",
+      "config_snapshot": "outputs/eval/20261223-132402_baseline/config.yaml",
+      "artifacts": {
+        "config_yaml": "config.yaml",
+        "events_csv": "events.csv",
+        "windows_csv": "windows.csv",
+        "summary_json": "summary.json"
+      },
+      "ignored_events": 0,
+      "gt_total": 14,
+      "pred_total": 14,
+      "metrics": {
+        "tolerance_sec": 2.0,
+        "strict_tolerance_sec": 0.6,
+        "class_aware": {
+          "matched": 13,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "class_agnostic": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_aware_0.6s": {
+          "matched": 13,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "class_agnostic_0.6s": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agreement_on_agnostic_matches": 0.9286,
+        "count": {
+          "gt_total": 14,
+          "pred_total": 14,
+          "count_error": 0,
+          "abs_error": 0,
+          "rel_error": 0.0,
+          "rel_error_pct": 0.0,
+          "accuracy_pct": 100.0
+        },
+        "per_class": {
+          "car": {
+            "gt": 14,
+            "pred": 13,
+            "error": -1
+          },
+          "motorcycle": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "bus": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "truck": {
+            "gt": 0,
+            "pred": 1,
+            "error": 1
+          }
+        },
+        "windows": {
+          "gt": [
+            8,
+            3,
+            3
+          ],
+          "pred": [
+            8,
+            3,
+            3
+          ],
+          "summary": [
+            8,
+            3,
+            3
+          ]
+        },
+        "matches_class_aware": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_159_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_3_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_2_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_183_662",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.48,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_4_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_7_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_174_577",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.08,
+            "dt": 0.020000000000003126
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_9_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_56_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_1_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_13_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_79_338",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          }
+        ],
+        "matches_class_agnostic": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_159_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_3_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_2_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_183_662",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.48,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_4_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_7_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_174_577",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.08,
+            "dt": 0.020000000000003126
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_9_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_56_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_1_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_13_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_79_338",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          },
+          {
+            "gt_idx": 10,
+            "pred_idx": 10,
+            "gt_id": "gt11",
+            "pred_key": "track_86_409",
+            "gt_class": "car",
+            "pred_class": "truck",
+            "gt_time": 16.65,
+            "pred_time": 16.36,
+            "dt": 0.28999999999999915
+          }
+        ],
+        "fn_class_aware": [
+          "gt11"
+        ],
+        "fp_class_aware": [
+          "track_86_409"
+        ],
+        "fn_class_agnostic": [],
+        "fp_class_agnostic": []
+      },
+      "errors": [
+        {
+          "run_id": "20261223-132402_baseline",
+          "run_name": "baseline",
+          "error_type": "FN",
+          "gt_id": "gt11",
+          "gt_class": "car",
+          "gt_time_sec": 16.65,
+          "pred_track_id": 86,
+          "pred_class": "truck",
+          "pred_time_sec": 16.36,
+          "abs_time_diff_sec": 0.29,
+          "detail": "class mismatch: same vehicle predicted as 'truck' at 16.36s (dt=0.29s)"
+        },
+        {
+          "run_id": "20261223-132402_baseline",
+          "run_name": "baseline",
+          "error_type": "FP",
+          "gt_id": "gt11",
+          "gt_class": "car",
+          "gt_time_sec": 16.65,
+          "pred_track_id": 86,
+          "pred_class": "truck",
+          "pred_time_sec": 16.36,
+          "abs_time_diff_sec": 0.29,
+          "detail": "class mismatch: GT gt11 is 'car' at 16.65s (dt=0.29s)"
+        }
+      ],
+      "event_list": [
+        {
+          "track_id": 4,
+          "class_name": "car",
+          "confidence": 0.8052,
+          "frame_index": 8,
+          "timestamp": 0.32,
+          "point_px": [
+            643.02,
+            573.42
+          ],
+          "bbox": [
+            541.15,
+            408.89,
+            746.65,
+            574.96
+          ],
+          "hits": 9
+        },
+        {
+          "track_id": 1,
+          "class_name": "car",
+          "confidence": 0.925,
+          "frame_index": 23,
+          "timestamp": 0.92,
+          "point_px": [
+            1009.03,
+            558.35
+          ],
+          "bbox": [
+            901.5,
+            389.45,
+            1125.13,
+            563.56
+          ],
+          "hits": 24
+        },
+        {
+          "track_id": 2,
+          "class_name": "car",
+          "confidence": 0.8235,
+          "frame_index": 39,
+          "timestamp": 1.56,
+          "point_px": [
+            643.52,
+            573.4
+          ],
+          "bbox": [
+            539.12,
+            405.35,
+            750.45,
+            575.37
+          ],
+          "hits": 40
+        },
+        {
+          "track_id": 6,
+          "class_name": "car",
+          "confidence": 0.8075,
+          "frame_index": 58,
+          "timestamp": 2.32,
+          "point_px": [
+            620.83,
+            574.33
+          ],
+          "bbox": [
+            522.98,
+            404.92,
+            723.71,
+            577.9
+          ],
+          "hits": 59
+        },
+        {
+          "track_id": 3,
+          "class_name": "car",
+          "confidence": 0.7422,
+          "frame_index": 76,
+          "timestamp": 3.04,
+          "point_px": [
+            996.54,
+            558.87
+          ],
+          "bbox": [
+            887.8,
+            377.3,
+            1110.79,
+            561.7
+          ],
+          "hits": 76
+        },
+        {
+          "track_id": 9,
+          "class_name": "car",
+          "confidence": 0.5675,
+          "frame_index": 87,
+          "timestamp": 3.48,
+          "point_px": [
+            588.56,
+            575.66
+          ],
+          "bbox": [
+            484.34,
+            393.68,
+            694.23,
+            576.97
+          ],
+          "hits": 88
+        },
+        {
+          "track_id": 7,
+          "class_name": "car",
+          "confidence": 0.7475,
+          "frame_index": 178,
+          "timestamp": 7.12,
+          "point_px": [
+            655.62,
+            572.9
+          ],
+          "bbox": [
+            548.89,
+            402.95,
+            764.2,
+            574.51
+          ],
+          "hits": 176
+        },
+        {
+          "track_id": 13,
+          "class_name": "car",
+          "confidence": 0.7009,
+          "frame_index": 241,
+          "timestamp": 9.64,
+          "point_px": [
+            987.65,
+            559.23
+          ],
+          "bbox": [
+            881.98,
+            396.03,
+            1098.94,
+            561.52
+          ],
+          "hits": 233
+        },
+        {
+          "track_id": 79,
+          "class_name": "car",
+          "confidence": 0.4467,
+          "frame_index": 338,
+          "timestamp": 13.52,
+          "point_px": [
+            680.2,
+            571.89
+          ],
+          "bbox": [
+            566.52,
+            368.57,
+            799.08,
+            576.6
+          ],
+          "hits": 201
+        },
+        {
+          "track_id": 56,
+          "class_name": "car",
+          "confidence": 0.8419,
+          "frame_index": 386,
+          "timestamp": 15.44,
+          "point_px": [
+            1049.73,
+            556.68
+          ],
+          "bbox": [
+            945.75,
+            389.08,
+            1165.02,
+            561.46
+          ],
+          "hits": 275
+        },
+        {
+          "track_id": 86,
+          "class_name": "truck",
+          "confidence": 0.5265,
+          "frame_index": 409,
+          "timestamp": 16.36,
+          "point_px": [
+            692.84,
+            571.37
+          ],
+          "bbox": [
+            586.14,
+            377.79,
+            801.06,
+            575.29
+          ],
+          "hits": 245
+        },
+        {
+          "track_id": 174,
+          "class_name": "car",
+          "confidence": 0.85,
+          "frame_index": 577,
+          "timestamp": 23.08,
+          "point_px": [
+            720.66,
+            570.22
+          ],
+          "bbox": [
+            610.8,
+            402.85,
+            830.8,
+            570.34
+          ],
+          "hits": 206
+        },
+        {
+          "track_id": 159,
+          "class_name": "car",
+          "confidence": 0.7852,
+          "frame_index": 600,
+          "timestamp": 24.0,
+          "point_px": [
+            1009.48,
+            558.33
+          ],
+          "bbox": [
+            905.36,
+            398.2,
+            1123.96,
+            563.66
+          ],
+          "hits": 259
+        },
+        {
+          "track_id": 183,
+          "class_name": "car",
+          "confidence": 0.8866,
+          "frame_index": 662,
+          "timestamp": 26.48,
+          "point_px": [
+            1000.79,
+            558.69
+          ],
+          "bbox": [
+            905.58,
+            395.77,
+            1106.34,
+            564.88
+          ],
+          "hits": 264
+        }
+      ],
+      "gt_list": [
+        {
+          "gt_id": "gt01",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.3,
+          "lane": "left",
+          "vehicle_desc": "Red Audi A3 hatchback"
+        },
+        {
+          "gt_id": "gt02",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.88,
+          "lane": "right",
+          "vehicle_desc": "White Vauxhall/Opel Astra hatchback"
+        },
+        {
+          "gt_id": "gt03",
+          "vehicle_class": "car",
+          "approx_time_sec": 1.55,
+          "lane": "left",
+          "vehicle_desc": "Black Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt04",
+          "vehicle_class": "car",
+          "approx_time_sec": 2.3,
+          "lane": "left",
+          "vehicle_desc": "Grey VW hatchback/MPV"
+        },
+        {
+          "gt_id": "gt05",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.05,
+          "lane": "right",
+          "vehicle_desc": "Red Nissan Qashqai crossover"
+        },
+        {
+          "gt_id": "gt06",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.45,
+          "lane": "left",
+          "vehicle_desc": "Black compact MPV/hatchback"
+        },
+        {
+          "gt_id": "gt07",
+          "vehicle_class": "car",
+          "approx_time_sec": 7.1,
+          "lane": "left",
+          "vehicle_desc": "Dark blue/grey VW Golf hatchback"
+        },
+        {
+          "gt_id": "gt08",
+          "vehicle_class": "car",
+          "approx_time_sec": 9.7,
+          "lane": "right",
+          "vehicle_desc": "White BMW 1-series hatchback"
+        },
+        {
+          "gt_id": "gt09",
+          "vehicle_class": "car",
+          "approx_time_sec": 13.6,
+          "lane": "left",
+          "vehicle_desc": "Dark blue Volvo XC90 SUV"
+        },
+        {
+          "gt_id": "gt10",
+          "vehicle_class": "car",
+          "approx_time_sec": 15.4,
+          "lane": "right",
+          "vehicle_desc": "Dark grey/black Citroen DS3 hatchback"
+        },
+        {
+          "gt_id": "gt11",
+          "vehicle_class": "car",
+          "approx_time_sec": 16.65,
+          "lane": "left",
+          "vehicle_desc": "Maroon Suzuki Vitara compact SUV"
+        },
+        {
+          "gt_id": "gt12",
+          "vehicle_class": "car",
+          "approx_time_sec": 23.1,
+          "lane": "left",
+          "vehicle_desc": "Silver Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt13",
+          "vehicle_class": "car",
+          "approx_time_sec": 24.0,
+          "lane": "right",
+          "vehicle_desc": "Silver Peugeot 307/308 hatchback"
+        },
+        {
+          "gt_id": "gt14",
+          "vehicle_class": "car",
+          "approx_time_sec": 26.5,
+          "lane": "right",
+          "vehicle_desc": "Blue VW Polo hatchback"
+        }
+      ],
+      "notes": "Default config (yolo11n, conf 0.25, bytetrack, imgsz 640, CPU); save_video=false so FPS excludes video encoding.",
+      "scored_at": "2026-12-23T13:25:49+08:00"
+    },
+    {
+      "run_id": "20261223-132549_yolo11s",
+      "run_name": "yolo11s",
+      "kind": "ablation",
+      "spec": {
+        "overrides": {
+          "model": "yolo11s.pt"
+        },
+        "variable": "model",
+        "value": "yolo11s.pt",
+        "baseline_value": "yolo11n.pt"
+      },
+      "model": "yolo11s.pt",
+      "conf": 0.25,
+      "iou": 0.5,
+      "tracker": "bytetrack.yaml",
+      "imgsz": 640,
+      "device": "cpu",
+      "save_video": false,
+      "frames": 750,
+      "duration_sec": 30.0,
+      "processing_sec": 161.804,
+      "processing_fps": 4.64,
+      "wall_sec": 162.131,
+      "output_dir": "outputs/eval/20261223-132549_yolo11s",
+      "config_path": "configs/eval/yolo11s.yaml",
+      "config_snapshot": "outputs/eval/20261223-132549_yolo11s/config.yaml",
+      "artifacts": {
+        "config_yaml": "config.yaml",
+        "events_csv": "events.csv",
+        "windows_csv": "windows.csv",
+        "summary_json": "summary.json"
+      },
+      "ignored_events": 0,
+      "gt_total": 14,
+      "pred_total": 14,
+      "metrics": {
+        "tolerance_sec": 2.0,
+        "strict_tolerance_sec": 0.6,
+        "class_aware": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agnostic": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_aware_0.6s": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agnostic_0.6s": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agreement_on_agnostic_matches": 1.0,
+        "count": {
+          "gt_total": 14,
+          "pred_total": 14,
+          "count_error": 0,
+          "abs_error": 0,
+          "rel_error": 0.0,
+          "rel_error_pct": 0.0,
+          "accuracy_pct": 100.0
+        },
+        "per_class": {
+          "car": {
+            "gt": 14,
+            "pred": 14,
+            "error": 0
+          },
+          "motorcycle": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "bus": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "truck": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          }
+        },
+        "windows": {
+          "gt": [
+            8,
+            3,
+            3
+          ],
+          "pred": [
+            8,
+            3,
+            3
+          ],
+          "summary": [
+            8,
+            3,
+            3
+          ]
+        },
+        "matches_class_aware": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_80_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_9_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_3_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_83_578",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.12,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_105_662",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.48,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_4_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_5_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_7_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_6_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_43_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_2_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_14_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_53_338",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          },
+          {
+            "gt_idx": 10,
+            "pred_idx": 10,
+            "gt_id": "gt11",
+            "pred_key": "track_56_409",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 16.65,
+            "pred_time": 16.36,
+            "dt": 0.28999999999999915
+          }
+        ],
+        "matches_class_agnostic": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_80_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_9_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_3_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_83_578",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.12,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_105_662",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.48,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_4_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_5_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_7_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_6_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_43_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_2_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_14_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_53_338",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          },
+          {
+            "gt_idx": 10,
+            "pred_idx": 10,
+            "gt_id": "gt11",
+            "pred_key": "track_56_409",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 16.65,
+            "pred_time": 16.36,
+            "dt": 0.28999999999999915
+          }
+        ],
+        "fn_class_aware": [],
+        "fp_class_aware": [],
+        "fn_class_agnostic": [],
+        "fp_class_agnostic": []
+      },
+      "errors": [],
+      "event_list": [
+        {
+          "track_id": 4,
+          "class_name": "car",
+          "confidence": 0.8787,
+          "frame_index": 8,
+          "timestamp": 0.32,
+          "point_px": [
+            646.55,
+            573.27
+          ],
+          "bbox": [
+            542.57,
+            408.52,
+            753.77,
+            575.27
+          ],
+          "hits": 9
+        },
+        {
+          "track_id": 2,
+          "class_name": "car",
+          "confidence": 0.9228,
+          "frame_index": 23,
+          "timestamp": 0.92,
+          "point_px": [
+            1010.59,
+            558.29
+          ],
+          "bbox": [
+            902.79,
+            391.46,
+            1125.88,
+            562.97
+          ],
+          "hits": 24
+        },
+        {
+          "track_id": 3,
+          "class_name": "car",
+          "confidence": 0.8671,
+          "frame_index": 39,
+          "timestamp": 1.56,
+          "point_px": [
+            649.13,
+            573.17
+          ],
+          "bbox": [
+            542.99,
+            405.32,
+            756.22,
+            573.91
+          ],
+          "hits": 40
+        },
+        {
+          "track_id": 5,
+          "class_name": "car",
+          "confidence": 0.8843,
+          "frame_index": 58,
+          "timestamp": 2.32,
+          "point_px": [
+            623.28,
+            574.23
+          ],
+          "bbox": [
+            520.58,
+            404.91,
+            729.15,
+            577.09
+          ],
+          "hits": 59
+        },
+        {
+          "track_id": 9,
+          "class_name": "car",
+          "confidence": 0.824,
+          "frame_index": 76,
+          "timestamp": 3.04,
+          "point_px": [
+            997.95,
+            558.81
+          ],
+          "bbox": [
+            888.96,
+            378.35,
+            1111.95,
+            561.02
+          ],
+          "hits": 77
+        },
+        {
+          "track_id": 6,
+          "class_name": "car",
+          "confidence": 0.913,
+          "frame_index": 87,
+          "timestamp": 3.48,
+          "point_px": [
+            588.67,
+            575.65
+          ],
+          "bbox": [
+            477.98,
+            392.53,
+            702.35,
+            578.15
+          ],
+          "hits": 88
+        },
+        {
+          "track_id": 7,
+          "class_name": "car",
+          "confidence": 0.8963,
+          "frame_index": 178,
+          "timestamp": 7.12,
+          "point_px": [
+            657.61,
+            572.82
+          ],
+          "bbox": [
+            548.98,
+            404.32,
+            767.03,
+            573.46
+          ],
+          "hits": 179
+        },
+        {
+          "track_id": 14,
+          "class_name": "car",
+          "confidence": 0.9104,
+          "frame_index": 241,
+          "timestamp": 9.64,
+          "point_px": [
+            986.03,
+            559.3
+          ],
+          "bbox": [
+            881.47,
+            396.12,
+            1098.28,
+            562.28
+          ],
+          "hits": 237
+        },
+        {
+          "track_id": 53,
+          "class_name": "car",
+          "confidence": 0.8736,
+          "frame_index": 338,
+          "timestamp": 13.52,
+          "point_px": [
+            680.94,
+            571.86
+          ],
+          "bbox": [
+            567.18,
+            368.57,
+            801.16,
+            576.82
+          ],
+          "hits": 198
+        },
+        {
+          "track_id": 43,
+          "class_name": "car",
+          "confidence": 0.9152,
+          "frame_index": 386,
+          "timestamp": 15.44,
+          "point_px": [
+            1051.49,
+            556.6
+          ],
+          "bbox": [
+            945.61,
+            390.62,
+            1166.35,
+            560.65
+          ],
+          "hits": 279
+        },
+        {
+          "track_id": 56,
+          "class_name": "car",
+          "confidence": 0.8287,
+          "frame_index": 409,
+          "timestamp": 16.36,
+          "point_px": [
+            692.61,
+            571.38
+          ],
+          "bbox": [
+            586.07,
+            378.1,
+            801.62,
+            575.29
+          ],
+          "hits": 252
+        },
+        {
+          "track_id": 83,
+          "class_name": "car",
+          "confidence": 0.9129,
+          "frame_index": 578,
+          "timestamp": 23.12,
+          "point_px": [
+            721.38,
+            570.19
+          ],
+          "bbox": [
+            617.58,
+            411.03,
+            839.08,
+            577.83
+          ],
+          "hits": 213
+        },
+        {
+          "track_id": 80,
+          "class_name": "car",
+          "confidence": 0.906,
+          "frame_index": 600,
+          "timestamp": 24.0,
+          "point_px": [
+            1011.8,
+            558.24
+          ],
+          "bbox": [
+            905.72,
+            398.9,
+            1125.42,
+            561.74
+          ],
+          "hits": 263
+        },
+        {
+          "track_id": 105,
+          "class_name": "car",
+          "confidence": 0.9256,
+          "frame_index": 662,
+          "timestamp": 26.48,
+          "point_px": [
+            1000.71,
+            558.7
+          ],
+          "bbox": [
+            904.73,
+            396.95,
+            1107.8,
+            564.86
+          ],
+          "hits": 265
+        }
+      ],
+      "gt_list": [
+        {
+          "gt_id": "gt01",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.3,
+          "lane": "left",
+          "vehicle_desc": "Red Audi A3 hatchback"
+        },
+        {
+          "gt_id": "gt02",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.88,
+          "lane": "right",
+          "vehicle_desc": "White Vauxhall/Opel Astra hatchback"
+        },
+        {
+          "gt_id": "gt03",
+          "vehicle_class": "car",
+          "approx_time_sec": 1.55,
+          "lane": "left",
+          "vehicle_desc": "Black Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt04",
+          "vehicle_class": "car",
+          "approx_time_sec": 2.3,
+          "lane": "left",
+          "vehicle_desc": "Grey VW hatchback/MPV"
+        },
+        {
+          "gt_id": "gt05",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.05,
+          "lane": "right",
+          "vehicle_desc": "Red Nissan Qashqai crossover"
+        },
+        {
+          "gt_id": "gt06",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.45,
+          "lane": "left",
+          "vehicle_desc": "Black compact MPV/hatchback"
+        },
+        {
+          "gt_id": "gt07",
+          "vehicle_class": "car",
+          "approx_time_sec": 7.1,
+          "lane": "left",
+          "vehicle_desc": "Dark blue/grey VW Golf hatchback"
+        },
+        {
+          "gt_id": "gt08",
+          "vehicle_class": "car",
+          "approx_time_sec": 9.7,
+          "lane": "right",
+          "vehicle_desc": "White BMW 1-series hatchback"
+        },
+        {
+          "gt_id": "gt09",
+          "vehicle_class": "car",
+          "approx_time_sec": 13.6,
+          "lane": "left",
+          "vehicle_desc": "Dark blue Volvo XC90 SUV"
+        },
+        {
+          "gt_id": "gt10",
+          "vehicle_class": "car",
+          "approx_time_sec": 15.4,
+          "lane": "right",
+          "vehicle_desc": "Dark grey/black Citroen DS3 hatchback"
+        },
+        {
+          "gt_id": "gt11",
+          "vehicle_class": "car",
+          "approx_time_sec": 16.65,
+          "lane": "left",
+          "vehicle_desc": "Maroon Suzuki Vitara compact SUV"
+        },
+        {
+          "gt_id": "gt12",
+          "vehicle_class": "car",
+          "approx_time_sec": 23.1,
+          "lane": "left",
+          "vehicle_desc": "Silver Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt13",
+          "vehicle_class": "car",
+          "approx_time_sec": 24.0,
+          "lane": "right",
+          "vehicle_desc": "Silver Peugeot 307/308 hatchback"
+        },
+        {
+          "gt_id": "gt14",
+          "vehicle_class": "car",
+          "approx_time_sec": 26.5,
+          "lane": "right",
+          "vehicle_desc": "Blue VW Polo hatchback"
+        }
+      ],
+      "notes": "Single-variable ablation: model yolo11n.pt -> yolo11s.pt (all else baseline).",
+      "scored_at": "2026-12-23T13:28:31+08:00"
+    },
+    {
+      "run_id": "20261223-132832_conf_0.15",
+      "run_name": "conf_0.15",
+      "kind": "ablation",
+      "spec": {
+        "overrides": {
+          "conf": 0.15
+        },
+        "variable": "conf",
+        "value": 0.15,
+        "baseline_value": 0.25
+      },
+      "model": "yolo11n.pt",
+      "conf": 0.15,
+      "iou": 0.5,
+      "tracker": "bytetrack.yaml",
+      "imgsz": 640,
+      "device": "cpu",
+      "save_video": false,
+      "frames": 750,
+      "duration_sec": 30.0,
+      "processing_sec": 112.828,
+      "processing_fps": 6.65,
+      "wall_sec": 113.138,
+      "output_dir": "outputs/eval/20261223-132832_conf_0.15",
+      "config_path": "configs/eval/conf_0.15.yaml",
+      "config_snapshot": "outputs/eval/20261223-132832_conf_0.15/config.yaml",
+      "artifacts": {
+        "config_yaml": "config.yaml",
+        "events_csv": "events.csv",
+        "windows_csv": "windows.csv",
+        "summary_json": "summary.json"
+      },
+      "ignored_events": 0,
+      "gt_total": 14,
+      "pred_total": 14,
+      "metrics": {
+        "tolerance_sec": 2.0,
+        "strict_tolerance_sec": 0.6,
+        "class_aware": {
+          "matched": 13,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "class_agnostic": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_aware_0.6s": {
+          "matched": 13,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "class_agnostic_0.6s": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agreement_on_agnostic_matches": 0.9286,
+        "count": {
+          "gt_total": 14,
+          "pred_total": 14,
+          "count_error": 0,
+          "abs_error": 0,
+          "rel_error": 0.0,
+          "rel_error_pct": 0.0,
+          "accuracy_pct": 100.0
+        },
+        "per_class": {
+          "car": {
+            "gt": 14,
+            "pred": 13,
+            "error": -1
+          },
+          "motorcycle": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "bus": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "truck": {
+            "gt": 0,
+            "pred": 1,
+            "error": 1
+          }
+        },
+        "windows": {
+          "gt": [
+            8,
+            3,
+            3
+          ],
+          "pred": [
+            8,
+            3,
+            3
+          ],
+          "summary": [
+            8,
+            3,
+            3
+          ]
+        },
+        "matches_class_aware": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_150_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_3_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_2_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_174_662",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.48,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_4_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_7_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_165_577",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.08,
+            "dt": 0.020000000000003126
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_9_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_50_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_1_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_11_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_72_338",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          }
+        ],
+        "matches_class_agnostic": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_150_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_3_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_2_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_174_662",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.48,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_4_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_7_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_165_577",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.08,
+            "dt": 0.020000000000003126
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_9_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_50_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_1_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_11_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_72_338",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          },
+          {
+            "gt_idx": 10,
+            "pred_idx": 10,
+            "gt_id": "gt11",
+            "pred_key": "track_79_409",
+            "gt_class": "car",
+            "pred_class": "truck",
+            "gt_time": 16.65,
+            "pred_time": 16.36,
+            "dt": 0.28999999999999915
+          }
+        ],
+        "fn_class_aware": [
+          "gt11"
+        ],
+        "fp_class_aware": [
+          "track_79_409"
+        ],
+        "fn_class_agnostic": [],
+        "fp_class_agnostic": []
+      },
+      "errors": [
+        {
+          "run_id": "20261223-132832_conf_0.15",
+          "run_name": "conf_0.15",
+          "error_type": "FN",
+          "gt_id": "gt11",
+          "gt_class": "car",
+          "gt_time_sec": 16.65,
+          "pred_track_id": 79,
+          "pred_class": "truck",
+          "pred_time_sec": 16.36,
+          "abs_time_diff_sec": 0.29,
+          "detail": "class mismatch: same vehicle predicted as 'truck' at 16.36s (dt=0.29s)"
+        },
+        {
+          "run_id": "20261223-132832_conf_0.15",
+          "run_name": "conf_0.15",
+          "error_type": "FP",
+          "gt_id": "gt11",
+          "gt_class": "car",
+          "gt_time_sec": 16.65,
+          "pred_track_id": 79,
+          "pred_class": "truck",
+          "pred_time_sec": 16.36,
+          "abs_time_diff_sec": 0.29,
+          "detail": "class mismatch: GT gt11 is 'car' at 16.65s (dt=0.29s)"
+        }
+      ],
+      "event_list": [
+        {
+          "track_id": 4,
+          "class_name": "car",
+          "confidence": 0.8052,
+          "frame_index": 8,
+          "timestamp": 0.32,
+          "point_px": [
+            643.02,
+            573.42
+          ],
+          "bbox": [
+            541.15,
+            408.89,
+            746.65,
+            574.96
+          ],
+          "hits": 9
+        },
+        {
+          "track_id": 1,
+          "class_name": "car",
+          "confidence": 0.925,
+          "frame_index": 23,
+          "timestamp": 0.92,
+          "point_px": [
+            1009.03,
+            558.35
+          ],
+          "bbox": [
+            901.5,
+            389.45,
+            1125.13,
+            563.56
+          ],
+          "hits": 24
+        },
+        {
+          "track_id": 2,
+          "class_name": "car",
+          "confidence": 0.8235,
+          "frame_index": 39,
+          "timestamp": 1.56,
+          "point_px": [
+            643.52,
+            573.4
+          ],
+          "bbox": [
+            539.12,
+            405.35,
+            750.45,
+            575.37
+          ],
+          "hits": 40
+        },
+        {
+          "track_id": 6,
+          "class_name": "car",
+          "confidence": 0.8075,
+          "frame_index": 58,
+          "timestamp": 2.32,
+          "point_px": [
+            620.83,
+            574.33
+          ],
+          "bbox": [
+            522.98,
+            404.92,
+            723.71,
+            577.9
+          ],
+          "hits": 59
+        },
+        {
+          "track_id": 3,
+          "class_name": "car",
+          "confidence": 0.7422,
+          "frame_index": 76,
+          "timestamp": 3.04,
+          "point_px": [
+            996.54,
+            558.87
+          ],
+          "bbox": [
+            887.8,
+            377.3,
+            1110.79,
+            561.7
+          ],
+          "hits": 77
+        },
+        {
+          "track_id": 9,
+          "class_name": "car",
+          "confidence": 0.5675,
+          "frame_index": 87,
+          "timestamp": 3.48,
+          "point_px": [
+            588.56,
+            575.66
+          ],
+          "bbox": [
+            484.34,
+            393.68,
+            694.23,
+            576.97
+          ],
+          "hits": 88
+        },
+        {
+          "track_id": 7,
+          "class_name": "car",
+          "confidence": 0.7475,
+          "frame_index": 178,
+          "timestamp": 7.12,
+          "point_px": [
+            655.62,
+            572.9
+          ],
+          "bbox": [
+            548.89,
+            402.95,
+            764.2,
+            574.51
+          ],
+          "hits": 176
+        },
+        {
+          "track_id": 11,
+          "class_name": "car",
+          "confidence": 0.7009,
+          "frame_index": 241,
+          "timestamp": 9.64,
+          "point_px": [
+            987.65,
+            559.23
+          ],
+          "bbox": [
+            881.97,
+            396.03,
+            1098.96,
+            561.52
+          ],
+          "hits": 226
+        },
+        {
+          "track_id": 72,
+          "class_name": "car",
+          "confidence": 0.4467,
+          "frame_index": 338,
+          "timestamp": 13.52,
+          "point_px": [
+            680.2,
+            571.89
+          ],
+          "bbox": [
+            566.52,
+            368.57,
+            799.08,
+            576.6
+          ],
+          "hits": 201
+        },
+        {
+          "track_id": 50,
+          "class_name": "car",
+          "confidence": 0.8419,
+          "frame_index": 386,
+          "timestamp": 15.44,
+          "point_px": [
+            1049.73,
+            556.68
+          ],
+          "bbox": [
+            945.75,
+            389.08,
+            1165.02,
+            561.46
+          ],
+          "hits": 275
+        },
+        {
+          "track_id": 79,
+          "class_name": "truck",
+          "confidence": 0.5265,
+          "frame_index": 409,
+          "timestamp": 16.36,
+          "point_px": [
+            692.84,
+            571.37
+          ],
+          "bbox": [
+            586.14,
+            377.79,
+            801.06,
+            575.29
+          ],
+          "hits": 254
+        },
+        {
+          "track_id": 165,
+          "class_name": "car",
+          "confidence": 0.85,
+          "frame_index": 577,
+          "timestamp": 23.08,
+          "point_px": [
+            720.66,
+            570.22
+          ],
+          "bbox": [
+            610.8,
+            402.85,
+            830.8,
+            570.34
+          ],
+          "hits": 205
+        },
+        {
+          "track_id": 150,
+          "class_name": "car",
+          "confidence": 0.7852,
+          "frame_index": 600,
+          "timestamp": 24.0,
+          "point_px": [
+            1009.48,
+            558.33
+          ],
+          "bbox": [
+            905.36,
+            398.2,
+            1123.96,
+            563.66
+          ],
+          "hits": 260
+        },
+        {
+          "track_id": 174,
+          "class_name": "car",
+          "confidence": 0.8866,
+          "frame_index": 662,
+          "timestamp": 26.48,
+          "point_px": [
+            1000.79,
+            558.69
+          ],
+          "bbox": [
+            905.58,
+            395.77,
+            1106.34,
+            564.88
+          ],
+          "hits": 265
+        }
+      ],
+      "gt_list": [
+        {
+          "gt_id": "gt01",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.3,
+          "lane": "left",
+          "vehicle_desc": "Red Audi A3 hatchback"
+        },
+        {
+          "gt_id": "gt02",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.88,
+          "lane": "right",
+          "vehicle_desc": "White Vauxhall/Opel Astra hatchback"
+        },
+        {
+          "gt_id": "gt03",
+          "vehicle_class": "car",
+          "approx_time_sec": 1.55,
+          "lane": "left",
+          "vehicle_desc": "Black Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt04",
+          "vehicle_class": "car",
+          "approx_time_sec": 2.3,
+          "lane": "left",
+          "vehicle_desc": "Grey VW hatchback/MPV"
+        },
+        {
+          "gt_id": "gt05",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.05,
+          "lane": "right",
+          "vehicle_desc": "Red Nissan Qashqai crossover"
+        },
+        {
+          "gt_id": "gt06",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.45,
+          "lane": "left",
+          "vehicle_desc": "Black compact MPV/hatchback"
+        },
+        {
+          "gt_id": "gt07",
+          "vehicle_class": "car",
+          "approx_time_sec": 7.1,
+          "lane": "left",
+          "vehicle_desc": "Dark blue/grey VW Golf hatchback"
+        },
+        {
+          "gt_id": "gt08",
+          "vehicle_class": "car",
+          "approx_time_sec": 9.7,
+          "lane": "right",
+          "vehicle_desc": "White BMW 1-series hatchback"
+        },
+        {
+          "gt_id": "gt09",
+          "vehicle_class": "car",
+          "approx_time_sec": 13.6,
+          "lane": "left",
+          "vehicle_desc": "Dark blue Volvo XC90 SUV"
+        },
+        {
+          "gt_id": "gt10",
+          "vehicle_class": "car",
+          "approx_time_sec": 15.4,
+          "lane": "right",
+          "vehicle_desc": "Dark grey/black Citroen DS3 hatchback"
+        },
+        {
+          "gt_id": "gt11",
+          "vehicle_class": "car",
+          "approx_time_sec": 16.65,
+          "lane": "left",
+          "vehicle_desc": "Maroon Suzuki Vitara compact SUV"
+        },
+        {
+          "gt_id": "gt12",
+          "vehicle_class": "car",
+          "approx_time_sec": 23.1,
+          "lane": "left",
+          "vehicle_desc": "Silver Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt13",
+          "vehicle_class": "car",
+          "approx_time_sec": 24.0,
+          "lane": "right",
+          "vehicle_desc": "Silver Peugeot 307/308 hatchback"
+        },
+        {
+          "gt_id": "gt14",
+          "vehicle_class": "car",
+          "approx_time_sec": 26.5,
+          "lane": "right",
+          "vehicle_desc": "Blue VW Polo hatchback"
+        }
+      ],
+      "notes": "Single-variable ablation: conf 0.25 -> 0.15 (all else baseline).",
+      "scored_at": "2026-12-23T13:30:25+08:00"
+    },
+    {
+      "run_id": "20261223-133025_conf_0.40",
+      "run_name": "conf_0.40",
+      "kind": "ablation",
+      "spec": {
+        "overrides": {
+          "conf": 0.4
+        },
+        "variable": "conf",
+        "value": 0.4,
+        "baseline_value": 0.25
+      },
+      "model": "yolo11n.pt",
+      "conf": 0.4,
+      "iou": 0.5,
+      "tracker": "bytetrack.yaml",
+      "imgsz": 640,
+      "device": "cpu",
+      "save_video": false,
+      "frames": 750,
+      "duration_sec": 30.0,
+      "processing_sec": 105.262,
+      "processing_fps": 7.13,
+      "wall_sec": 105.742,
+      "output_dir": "outputs/eval/20261223-133025_conf_0.40",
+      "config_path": "configs/eval/conf_0.40.yaml",
+      "config_snapshot": "outputs/eval/20261223-133025_conf_0.40/config.yaml",
+      "artifacts": {
+        "config_yaml": "config.yaml",
+        "events_csv": "events.csv",
+        "windows_csv": "windows.csv",
+        "summary_json": "summary.json"
+      },
+      "ignored_events": 0,
+      "gt_total": 14,
+      "pred_total": 14,
+      "metrics": {
+        "tolerance_sec": 2.0,
+        "strict_tolerance_sec": 0.6,
+        "class_aware": {
+          "matched": 12,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.8571,
+          "recall": 0.8571,
+          "f1": 0.8571
+        },
+        "class_agnostic": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_aware_0.6s": {
+          "matched": 12,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.8571,
+          "recall": 0.8571,
+          "f1": 0.8571
+        },
+        "class_agnostic_0.6s": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agreement_on_agnostic_matches": 0.8571,
+        "count": {
+          "gt_total": 14,
+          "pred_total": 14,
+          "count_error": 0,
+          "abs_error": 0,
+          "rel_error": 0.0,
+          "rel_error_pct": 0.0,
+          "accuracy_pct": 100.0
+        },
+        "per_class": {
+          "car": {
+            "gt": 14,
+            "pred": 12,
+            "error": -2
+          },
+          "motorcycle": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "bus": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "truck": {
+            "gt": 0,
+            "pred": 2,
+            "error": 2
+          }
+        },
+        "windows": {
+          "gt": [
+            8,
+            3,
+            3
+          ],
+          "pred": [
+            8,
+            3,
+            3
+          ],
+          "summary": [
+            8,
+            3,
+            3
+          ]
+        },
+        "matches_class_aware": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_86_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_3_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_2_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_95_662",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.48,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_4_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_7_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_90_577",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.08,
+            "dt": 0.020000000000003126
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_8_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_40_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_1_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_11_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          }
+        ],
+        "matches_class_agnostic": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_86_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_3_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_2_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_95_662",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.48,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_4_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_7_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_90_577",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.08,
+            "dt": 0.020000000000003126
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_8_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_40_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_1_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_11_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_51_338",
+            "gt_class": "car",
+            "pred_class": "truck",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          },
+          {
+            "gt_idx": 10,
+            "pred_idx": 10,
+            "gt_id": "gt11",
+            "pred_key": "track_56_409",
+            "gt_class": "car",
+            "pred_class": "truck",
+            "gt_time": 16.65,
+            "pred_time": 16.36,
+            "dt": 0.28999999999999915
+          }
+        ],
+        "fn_class_aware": [
+          "gt09",
+          "gt11"
+        ],
+        "fp_class_aware": [
+          "track_51_338",
+          "track_56_409"
+        ],
+        "fn_class_agnostic": [],
+        "fp_class_agnostic": []
+      },
+      "errors": [
+        {
+          "run_id": "20261223-133025_conf_0.40",
+          "run_name": "conf_0.40",
+          "error_type": "FN",
+          "gt_id": "gt09",
+          "gt_class": "car",
+          "gt_time_sec": 13.6,
+          "pred_track_id": 51,
+          "pred_class": "truck",
+          "pred_time_sec": 13.52,
+          "abs_time_diff_sec": 0.08,
+          "detail": "class mismatch: same vehicle predicted as 'truck' at 13.52s (dt=0.08s)"
+        },
+        {
+          "run_id": "20261223-133025_conf_0.40",
+          "run_name": "conf_0.40",
+          "error_type": "FN",
+          "gt_id": "gt11",
+          "gt_class": "car",
+          "gt_time_sec": 16.65,
+          "pred_track_id": 56,
+          "pred_class": "truck",
+          "pred_time_sec": 16.36,
+          "abs_time_diff_sec": 0.29,
+          "detail": "class mismatch: same vehicle predicted as 'truck' at 16.36s (dt=0.29s)"
+        },
+        {
+          "run_id": "20261223-133025_conf_0.40",
+          "run_name": "conf_0.40",
+          "error_type": "FP",
+          "gt_id": "gt09",
+          "gt_class": "car",
+          "gt_time_sec": 13.6,
+          "pred_track_id": 51,
+          "pred_class": "truck",
+          "pred_time_sec": 13.52,
+          "abs_time_diff_sec": 0.08,
+          "detail": "class mismatch: GT gt09 is 'car' at 13.60s (dt=0.08s)"
+        },
+        {
+          "run_id": "20261223-133025_conf_0.40",
+          "run_name": "conf_0.40",
+          "error_type": "FP",
+          "gt_id": "gt11",
+          "gt_class": "car",
+          "gt_time_sec": 16.65,
+          "pred_track_id": 56,
+          "pred_class": "truck",
+          "pred_time_sec": 16.36,
+          "abs_time_diff_sec": 0.29,
+          "detail": "class mismatch: GT gt11 is 'car' at 16.65s (dt=0.29s)"
+        }
+      ],
+      "event_list": [
+        {
+          "track_id": 4,
+          "class_name": "car",
+          "confidence": 0.8052,
+          "frame_index": 8,
+          "timestamp": 0.32,
+          "point_px": [
+            643.02,
+            573.42
+          ],
+          "bbox": [
+            541.15,
+            408.89,
+            746.65,
+            574.96
+          ],
+          "hits": 9
+        },
+        {
+          "track_id": 1,
+          "class_name": "car",
+          "confidence": 0.925,
+          "frame_index": 23,
+          "timestamp": 0.92,
+          "point_px": [
+            1009.03,
+            558.35
+          ],
+          "bbox": [
+            901.5,
+            389.45,
+            1125.13,
+            563.56
+          ],
+          "hits": 24
+        },
+        {
+          "track_id": 2,
+          "class_name": "car",
+          "confidence": 0.8235,
+          "frame_index": 39,
+          "timestamp": 1.56,
+          "point_px": [
+            643.52,
+            573.4
+          ],
+          "bbox": [
+            539.12,
+            405.35,
+            750.45,
+            575.37
+          ],
+          "hits": 40
+        },
+        {
+          "track_id": 6,
+          "class_name": "car",
+          "confidence": 0.8075,
+          "frame_index": 58,
+          "timestamp": 2.32,
+          "point_px": [
+            620.83,
+            574.33
+          ],
+          "bbox": [
+            522.98,
+            404.92,
+            723.71,
+            577.9
+          ],
+          "hits": 59
+        },
+        {
+          "track_id": 3,
+          "class_name": "car",
+          "confidence": 0.7422,
+          "frame_index": 76,
+          "timestamp": 3.04,
+          "point_px": [
+            996.54,
+            558.87
+          ],
+          "bbox": [
+            887.8,
+            377.3,
+            1110.79,
+            561.7
+          ],
+          "hits": 74
+        },
+        {
+          "track_id": 8,
+          "class_name": "car",
+          "confidence": 0.5675,
+          "frame_index": 87,
+          "timestamp": 3.48,
+          "point_px": [
+            588.56,
+            575.66
+          ],
+          "bbox": [
+            484.34,
+            393.68,
+            694.23,
+            576.97
+          ],
+          "hits": 88
+        },
+        {
+          "track_id": 7,
+          "class_name": "car",
+          "confidence": 0.7475,
+          "frame_index": 178,
+          "timestamp": 7.12,
+          "point_px": [
+            655.62,
+            572.9
+          ],
+          "bbox": [
+            548.89,
+            402.95,
+            764.2,
+            574.51
+          ],
+          "hits": 175
+        },
+        {
+          "track_id": 11,
+          "class_name": "car",
+          "confidence": 0.7009,
+          "frame_index": 241,
+          "timestamp": 9.64,
+          "point_px": [
+            987.65,
+            559.23
+          ],
+          "bbox": [
+            881.98,
+            396.03,
+            1098.94,
+            561.52
+          ],
+          "hits": 208
+        },
+        {
+          "track_id": 51,
+          "class_name": "truck",
+          "confidence": 0.4513,
+          "frame_index": 338,
+          "timestamp": 13.52,
+          "point_px": [
+            680.11,
+            571.89
+          ],
+          "bbox": [
+            566.34,
+            368.61,
+            799.18,
+            576.91
+          ],
+          "hits": 193
+        },
+        {
+          "track_id": 40,
+          "class_name": "car",
+          "confidence": 0.8419,
+          "frame_index": 386,
+          "timestamp": 15.44,
+          "point_px": [
+            1049.73,
+            556.68
+          ],
+          "bbox": [
+            945.75,
+            389.08,
+            1165.02,
+            561.46
+          ],
+          "hits": 275
+        },
+        {
+          "track_id": 56,
+          "class_name": "truck",
+          "confidence": 0.5265,
+          "frame_index": 409,
+          "timestamp": 16.36,
+          "point_px": [
+            692.77,
+            571.37
+          ],
+          "bbox": [
+            586.15,
+            377.76,
+            800.99,
+            575.3
+          ],
+          "hits": 194
+        },
+        {
+          "track_id": 90,
+          "class_name": "car",
+          "confidence": 0.85,
+          "frame_index": 577,
+          "timestamp": 23.08,
+          "point_px": [
+            720.66,
+            570.22
+          ],
+          "bbox": [
+            610.79,
+            402.85,
+            830.8,
+            570.34
+          ],
+          "hits": 204
+        },
+        {
+          "track_id": 86,
+          "class_name": "car",
+          "confidence": 0.7852,
+          "frame_index": 600,
+          "timestamp": 24.0,
+          "point_px": [
+            1009.48,
+            558.33
+          ],
+          "bbox": [
+            905.36,
+            398.2,
+            1123.96,
+            563.66
+          ],
+          "hits": 260
+        },
+        {
+          "track_id": 95,
+          "class_name": "car",
+          "confidence": 0.8866,
+          "frame_index": 662,
+          "timestamp": 26.48,
+          "point_px": [
+            1000.79,
+            558.69
+          ],
+          "bbox": [
+            905.58,
+            395.77,
+            1106.34,
+            564.88
+          ],
+          "hits": 257
+        }
+      ],
+      "gt_list": [
+        {
+          "gt_id": "gt01",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.3,
+          "lane": "left",
+          "vehicle_desc": "Red Audi A3 hatchback"
+        },
+        {
+          "gt_id": "gt02",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.88,
+          "lane": "right",
+          "vehicle_desc": "White Vauxhall/Opel Astra hatchback"
+        },
+        {
+          "gt_id": "gt03",
+          "vehicle_class": "car",
+          "approx_time_sec": 1.55,
+          "lane": "left",
+          "vehicle_desc": "Black Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt04",
+          "vehicle_class": "car",
+          "approx_time_sec": 2.3,
+          "lane": "left",
+          "vehicle_desc": "Grey VW hatchback/MPV"
+        },
+        {
+          "gt_id": "gt05",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.05,
+          "lane": "right",
+          "vehicle_desc": "Red Nissan Qashqai crossover"
+        },
+        {
+          "gt_id": "gt06",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.45,
+          "lane": "left",
+          "vehicle_desc": "Black compact MPV/hatchback"
+        },
+        {
+          "gt_id": "gt07",
+          "vehicle_class": "car",
+          "approx_time_sec": 7.1,
+          "lane": "left",
+          "vehicle_desc": "Dark blue/grey VW Golf hatchback"
+        },
+        {
+          "gt_id": "gt08",
+          "vehicle_class": "car",
+          "approx_time_sec": 9.7,
+          "lane": "right",
+          "vehicle_desc": "White BMW 1-series hatchback"
+        },
+        {
+          "gt_id": "gt09",
+          "vehicle_class": "car",
+          "approx_time_sec": 13.6,
+          "lane": "left",
+          "vehicle_desc": "Dark blue Volvo XC90 SUV"
+        },
+        {
+          "gt_id": "gt10",
+          "vehicle_class": "car",
+          "approx_time_sec": 15.4,
+          "lane": "right",
+          "vehicle_desc": "Dark grey/black Citroen DS3 hatchback"
+        },
+        {
+          "gt_id": "gt11",
+          "vehicle_class": "car",
+          "approx_time_sec": 16.65,
+          "lane": "left",
+          "vehicle_desc": "Maroon Suzuki Vitara compact SUV"
+        },
+        {
+          "gt_id": "gt12",
+          "vehicle_class": "car",
+          "approx_time_sec": 23.1,
+          "lane": "left",
+          "vehicle_desc": "Silver Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt13",
+          "vehicle_class": "car",
+          "approx_time_sec": 24.0,
+          "lane": "right",
+          "vehicle_desc": "Silver Peugeot 307/308 hatchback"
+        },
+        {
+          "gt_id": "gt14",
+          "vehicle_class": "car",
+          "approx_time_sec": 26.5,
+          "lane": "right",
+          "vehicle_desc": "Blue VW Polo hatchback"
+        }
+      ],
+      "notes": "Single-variable ablation: conf 0.25 -> 0.40 (all else baseline).",
+      "scored_at": "2026-12-23T13:32:10+08:00"
+    },
+    {
+      "run_id": "20261223-133211_botsort",
+      "run_name": "botsort",
+      "kind": "ablation",
+      "spec": {
+        "overrides": {
+          "tracker": "botsort.yaml"
+        },
+        "variable": "tracker",
+        "value": "botsort.yaml",
+        "baseline_value": "bytetrack.yaml"
+      },
+      "model": "yolo11n.pt",
+      "conf": 0.25,
+      "iou": 0.5,
+      "tracker": "botsort.yaml",
+      "imgsz": 640,
+      "device": "cpu",
+      "save_video": false,
+      "frames": 750,
+      "duration_sec": 30.0,
+      "processing_sec": 124.842,
+      "processing_fps": 6.01,
+      "wall_sec": 125.104,
+      "output_dir": "outputs/eval/20261223-133211_botsort",
+      "config_path": "configs/eval/botsort.yaml",
+      "config_snapshot": "outputs/eval/20261223-133211_botsort/config.yaml",
+      "artifacts": {
+        "config_yaml": "config.yaml",
+        "events_csv": "events.csv",
+        "windows_csv": "windows.csv",
+        "summary_json": "summary.json"
+      },
+      "ignored_events": 0,
+      "gt_total": 14,
+      "pred_total": 14,
+      "metrics": {
+        "tolerance_sec": 2.0,
+        "strict_tolerance_sec": 0.6,
+        "class_aware": {
+          "matched": 13,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "class_agnostic": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_aware_0.6s": {
+          "matched": 13,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "class_agnostic_0.6s": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agreement_on_agnostic_matches": 0.9286,
+        "count": {
+          "gt_total": 14,
+          "pred_total": 14,
+          "count_error": 0,
+          "abs_error": 0,
+          "rel_error": 0.0,
+          "rel_error_pct": 0.0,
+          "accuracy_pct": 100.0
+        },
+        "per_class": {
+          "car": {
+            "gt": 14,
+            "pred": 13,
+            "error": -1
+          },
+          "motorcycle": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "bus": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "truck": {
+            "gt": 0,
+            "pred": 1,
+            "error": 1
+          }
+        },
+        "windows": {
+          "gt": [
+            8,
+            3,
+            3
+          ],
+          "pred": [
+            8,
+            3,
+            3
+          ],
+          "summary": [
+            8,
+            3,
+            3
+          ]
+        },
+        "matches_class_aware": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_157_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_3_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_2_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_4_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_7_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_173_577",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.08,
+            "dt": 0.020000000000003126
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_9_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_54_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_1_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_13_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_181_661",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.44,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_76_338",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          }
+        ],
+        "matches_class_agnostic": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_157_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_3_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_2_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_4_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_7_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_173_577",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.08,
+            "dt": 0.020000000000003126
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_9_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_54_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_1_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_13_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_181_661",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.44,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_76_338",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          },
+          {
+            "gt_idx": 10,
+            "pred_idx": 10,
+            "gt_id": "gt11",
+            "pred_key": "track_83_409",
+            "gt_class": "car",
+            "pred_class": "truck",
+            "gt_time": 16.65,
+            "pred_time": 16.36,
+            "dt": 0.28999999999999915
+          }
+        ],
+        "fn_class_aware": [
+          "gt11"
+        ],
+        "fp_class_aware": [
+          "track_83_409"
+        ],
+        "fn_class_agnostic": [],
+        "fp_class_agnostic": []
+      },
+      "errors": [
+        {
+          "run_id": "20261223-133211_botsort",
+          "run_name": "botsort",
+          "error_type": "FN",
+          "gt_id": "gt11",
+          "gt_class": "car",
+          "gt_time_sec": 16.65,
+          "pred_track_id": 83,
+          "pred_class": "truck",
+          "pred_time_sec": 16.36,
+          "abs_time_diff_sec": 0.29,
+          "detail": "class mismatch: same vehicle predicted as 'truck' at 16.36s (dt=0.29s)"
+        },
+        {
+          "run_id": "20261223-133211_botsort",
+          "run_name": "botsort",
+          "error_type": "FP",
+          "gt_id": "gt11",
+          "gt_class": "car",
+          "gt_time_sec": 16.65,
+          "pred_track_id": 83,
+          "pred_class": "truck",
+          "pred_time_sec": 16.36,
+          "abs_time_diff_sec": 0.29,
+          "detail": "class mismatch: GT gt11 is 'car' at 16.65s (dt=0.29s)"
+        }
+      ],
+      "event_list": [
+        {
+          "track_id": 4,
+          "class_name": "car",
+          "confidence": 0.8052,
+          "frame_index": 8,
+          "timestamp": 0.32,
+          "point_px": [
+            642.92,
+            573.42
+          ],
+          "bbox": [
+            540.12,
+            409.28,
+            748.06,
+            575.54
+          ],
+          "hits": 9
+        },
+        {
+          "track_id": 1,
+          "class_name": "car",
+          "confidence": 0.925,
+          "frame_index": 23,
+          "timestamp": 0.92,
+          "point_px": [
+            1008.9,
+            558.36
+          ],
+          "bbox": [
+            902.33,
+            389.75,
+            1124.51,
+            563.88
+          ],
+          "hits": 24
+        },
+        {
+          "track_id": 2,
+          "class_name": "car",
+          "confidence": 0.8235,
+          "frame_index": 39,
+          "timestamp": 1.56,
+          "point_px": [
+            643.37,
+            573.4
+          ],
+          "bbox": [
+            540.78,
+            405.66,
+            748.94,
+            575.7
+          ],
+          "hits": 40
+        },
+        {
+          "track_id": 6,
+          "class_name": "car",
+          "confidence": 0.8075,
+          "frame_index": 58,
+          "timestamp": 2.32,
+          "point_px": [
+            620.64,
+            574.34
+          ],
+          "bbox": [
+            522.52,
+            405.28,
+            724.36,
+            578.34
+          ],
+          "hits": 59
+        },
+        {
+          "track_id": 3,
+          "class_name": "car",
+          "confidence": 0.7422,
+          "frame_index": 76,
+          "timestamp": 3.04,
+          "point_px": [
+            996.44,
+            558.87
+          ],
+          "bbox": [
+            889.15,
+            377.49,
+            1109.48,
+            561.83
+          ],
+          "hits": 77
+        },
+        {
+          "track_id": 9,
+          "class_name": "car",
+          "confidence": 0.5675,
+          "frame_index": 87,
+          "timestamp": 3.48,
+          "point_px": [
+            588.41,
+            575.66
+          ],
+          "bbox": [
+            483.54,
+            394.0,
+            695.2,
+            577.37
+          ],
+          "hits": 87
+        },
+        {
+          "track_id": 7,
+          "class_name": "car",
+          "confidence": 0.7475,
+          "frame_index": 178,
+          "timestamp": 7.12,
+          "point_px": [
+            655.39,
+            572.91
+          ],
+          "bbox": [
+            549.02,
+            403.61,
+            764.79,
+            575.69
+          ],
+          "hits": 177
+        },
+        {
+          "track_id": 13,
+          "class_name": "car",
+          "confidence": 0.7009,
+          "frame_index": 241,
+          "timestamp": 9.64,
+          "point_px": [
+            987.63,
+            559.23
+          ],
+          "bbox": [
+            882.62,
+            395.85,
+            1097.64,
+            561.17
+          ],
+          "hits": 233
+        },
+        {
+          "track_id": 76,
+          "class_name": "car",
+          "confidence": 0.4467,
+          "frame_index": 338,
+          "timestamp": 13.52,
+          "point_px": [
+            680.0,
+            571.9
+          ],
+          "bbox": [
+            566.31,
+            368.49,
+            798.79,
+            576.41
+          ],
+          "hits": 204
+        },
+        {
+          "track_id": 54,
+          "class_name": "car",
+          "confidence": 0.8419,
+          "frame_index": 386,
+          "timestamp": 15.44,
+          "point_px": [
+            1049.59,
+            556.68
+          ],
+          "bbox": [
+            945.5,
+            388.96,
+            1164.11,
+            561.13
+          ],
+          "hits": 275
+        },
+        {
+          "track_id": 83,
+          "class_name": "truck",
+          "confidence": 0.5265,
+          "frame_index": 409,
+          "timestamp": 16.36,
+          "point_px": [
+            692.95,
+            571.36
+          ],
+          "bbox": [
+            587.75,
+            378.41,
+            799.91,
+            576.35
+          ],
+          "hits": 248
+        },
+        {
+          "track_id": 173,
+          "class_name": "car",
+          "confidence": 0.85,
+          "frame_index": 577,
+          "timestamp": 23.08,
+          "point_px": [
+            720.11,
+            570.24
+          ],
+          "bbox": [
+            611.15,
+            403.62,
+            832.34,
+            571.67
+          ],
+          "hits": 203
+        },
+        {
+          "track_id": 157,
+          "class_name": "car",
+          "confidence": 0.7852,
+          "frame_index": 600,
+          "timestamp": 24.0,
+          "point_px": [
+            1009.1,
+            558.35
+          ],
+          "bbox": [
+            906.42,
+            398.21,
+            1122.14,
+            563.58
+          ],
+          "hits": 261
+        },
+        {
+          "track_id": 181,
+          "class_name": "car",
+          "confidence": 0.896,
+          "frame_index": 661,
+          "timestamp": 26.44,
+          "point_px": [
+            1000.61,
+            558.7
+          ],
+          "bbox": [
+            902.44,
+            390.89,
+            1100.18,
+            559.33
+          ],
+          "hits": 263
+        }
+      ],
+      "gt_list": [
+        {
+          "gt_id": "gt01",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.3,
+          "lane": "left",
+          "vehicle_desc": "Red Audi A3 hatchback"
+        },
+        {
+          "gt_id": "gt02",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.88,
+          "lane": "right",
+          "vehicle_desc": "White Vauxhall/Opel Astra hatchback"
+        },
+        {
+          "gt_id": "gt03",
+          "vehicle_class": "car",
+          "approx_time_sec": 1.55,
+          "lane": "left",
+          "vehicle_desc": "Black Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt04",
+          "vehicle_class": "car",
+          "approx_time_sec": 2.3,
+          "lane": "left",
+          "vehicle_desc": "Grey VW hatchback/MPV"
+        },
+        {
+          "gt_id": "gt05",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.05,
+          "lane": "right",
+          "vehicle_desc": "Red Nissan Qashqai crossover"
+        },
+        {
+          "gt_id": "gt06",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.45,
+          "lane": "left",
+          "vehicle_desc": "Black compact MPV/hatchback"
+        },
+        {
+          "gt_id": "gt07",
+          "vehicle_class": "car",
+          "approx_time_sec": 7.1,
+          "lane": "left",
+          "vehicle_desc": "Dark blue/grey VW Golf hatchback"
+        },
+        {
+          "gt_id": "gt08",
+          "vehicle_class": "car",
+          "approx_time_sec": 9.7,
+          "lane": "right",
+          "vehicle_desc": "White BMW 1-series hatchback"
+        },
+        {
+          "gt_id": "gt09",
+          "vehicle_class": "car",
+          "approx_time_sec": 13.6,
+          "lane": "left",
+          "vehicle_desc": "Dark blue Volvo XC90 SUV"
+        },
+        {
+          "gt_id": "gt10",
+          "vehicle_class": "car",
+          "approx_time_sec": 15.4,
+          "lane": "right",
+          "vehicle_desc": "Dark grey/black Citroen DS3 hatchback"
+        },
+        {
+          "gt_id": "gt11",
+          "vehicle_class": "car",
+          "approx_time_sec": 16.65,
+          "lane": "left",
+          "vehicle_desc": "Maroon Suzuki Vitara compact SUV"
+        },
+        {
+          "gt_id": "gt12",
+          "vehicle_class": "car",
+          "approx_time_sec": 23.1,
+          "lane": "left",
+          "vehicle_desc": "Silver Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt13",
+          "vehicle_class": "car",
+          "approx_time_sec": 24.0,
+          "lane": "right",
+          "vehicle_desc": "Silver Peugeot 307/308 hatchback"
+        },
+        {
+          "gt_id": "gt14",
+          "vehicle_class": "car",
+          "approx_time_sec": 26.5,
+          "lane": "right",
+          "vehicle_desc": "Blue VW Polo hatchback"
+        }
+      ],
+      "notes": "Single-variable ablation: tracker bytetrack.yaml -> botsort.yaml (all else baseline).",
+      "scored_at": "2026-12-23T13:34:16+08:00"
+    },
+    {
+      "run_id": "20261223-133416_imgsz_480",
+      "run_name": "imgsz_480",
+      "kind": "ablation",
+      "spec": {
+        "overrides": {
+          "imgsz": 480
+        },
+        "variable": "imgsz",
+        "value": 480,
+        "baseline_value": 640
+      },
+      "model": "yolo11n.pt",
+      "conf": 0.25,
+      "iou": 0.5,
+      "tracker": "bytetrack.yaml",
+      "imgsz": 480,
+      "device": "cpu",
+      "save_video": false,
+      "frames": 750,
+      "duration_sec": 30.0,
+      "processing_sec": 75.386,
+      "processing_fps": 9.95,
+      "wall_sec": 75.635,
+      "output_dir": "outputs/eval/20261223-133416_imgsz_480",
+      "config_path": "configs/eval/imgsz_480.yaml",
+      "config_snapshot": "outputs/eval/20261223-133416_imgsz_480/config.yaml",
+      "artifacts": {
+        "config_yaml": "config.yaml",
+        "events_csv": "events.csv",
+        "windows_csv": "windows.csv",
+        "summary_json": "summary.json"
+      },
+      "ignored_events": 0,
+      "gt_total": 14,
+      "pred_total": 14,
+      "metrics": {
+        "tolerance_sec": 2.0,
+        "strict_tolerance_sec": 0.6,
+        "class_aware": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agnostic": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_aware_0.6s": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agnostic_0.6s": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agreement_on_agnostic_matches": 1.0,
+        "count": {
+          "gt_total": 14,
+          "pred_total": 14,
+          "count_error": 0,
+          "abs_error": 0,
+          "rel_error": 0.0,
+          "rel_error_pct": 0.0,
+          "accuracy_pct": 100.0
+        },
+        "per_class": {
+          "car": {
+            "gt": 14,
+            "pred": 14,
+            "error": 0
+          },
+          "motorcycle": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "bus": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "truck": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          }
+        },
+        "windows": {
+          "gt": [
+            8,
+            3,
+            3
+          ],
+          "pred": [
+            8,
+            3,
+            3
+          ],
+          "summary": [
+            8,
+            3,
+            3
+          ]
+        },
+        "matches_class_aware": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_197_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_7_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_4_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_227_662",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.48,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_2_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_5_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_215_577",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.08,
+            "dt": 0.020000000000003126
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_9_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_87_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_3_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_44_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_93_338",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          },
+          {
+            "gt_idx": 10,
+            "pred_idx": 10,
+            "gt_id": "gt11",
+            "pred_key": "track_112_409",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 16.65,
+            "pred_time": 16.36,
+            "dt": 0.28999999999999915
+          }
+        ],
+        "matches_class_agnostic": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_197_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_7_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_4_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_227_662",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.48,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_2_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_5_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_215_577",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.08,
+            "dt": 0.020000000000003126
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_9_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_87_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_3_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_44_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_93_338",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          },
+          {
+            "gt_idx": 10,
+            "pred_idx": 10,
+            "gt_id": "gt11",
+            "pred_key": "track_112_409",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 16.65,
+            "pred_time": 16.36,
+            "dt": 0.28999999999999915
+          }
+        ],
+        "fn_class_aware": [],
+        "fp_class_aware": [],
+        "fn_class_agnostic": [],
+        "fp_class_agnostic": []
+      },
+      "errors": [],
+      "event_list": [
+        {
+          "track_id": 2,
+          "class_name": "car",
+          "confidence": 0.8617,
+          "frame_index": 8,
+          "timestamp": 0.32,
+          "point_px": [
+            643.27,
+            573.41
+          ],
+          "bbox": [
+            540.3,
+            406.88,
+            749.02,
+            575.6
+          ],
+          "hits": 9
+        },
+        {
+          "track_id": 3,
+          "class_name": "car",
+          "confidence": 0.8002,
+          "frame_index": 23,
+          "timestamp": 0.92,
+          "point_px": [
+            1006.55,
+            558.45
+          ],
+          "bbox": [
+            898.36,
+            389.07,
+            1125.94,
+            564.62
+          ],
+          "hits": 24
+        },
+        {
+          "track_id": 4,
+          "class_name": "car",
+          "confidence": 0.8767,
+          "frame_index": 39,
+          "timestamp": 1.56,
+          "point_px": [
+            646.1,
+            573.29
+          ],
+          "bbox": [
+            540.75,
+            405.95,
+            752.75,
+            574.09
+          ],
+          "hits": 40
+        },
+        {
+          "track_id": 6,
+          "class_name": "car",
+          "confidence": 0.7115,
+          "frame_index": 58,
+          "timestamp": 2.32,
+          "point_px": [
+            619.42,
+            574.39
+          ],
+          "bbox": [
+            524.88,
+            404.62,
+            721.99,
+            578.62
+          ],
+          "hits": 59
+        },
+        {
+          "track_id": 7,
+          "class_name": "car",
+          "confidence": 0.7904,
+          "frame_index": 76,
+          "timestamp": 3.04,
+          "point_px": [
+            997.76,
+            558.82
+          ],
+          "bbox": [
+            888.91,
+            378.25,
+            1109.99,
+            560.69
+          ],
+          "hits": 76
+        },
+        {
+          "track_id": 9,
+          "class_name": "car",
+          "confidence": 0.8352,
+          "frame_index": 87,
+          "timestamp": 3.48,
+          "point_px": [
+            586.53,
+            575.74
+          ],
+          "bbox": [
+            482.51,
+            393.14,
+            691.62,
+            577.2
+          ],
+          "hits": 88
+        },
+        {
+          "track_id": 5,
+          "class_name": "car",
+          "confidence": 0.7411,
+          "frame_index": 178,
+          "timestamp": 7.12,
+          "point_px": [
+            657.37,
+            572.83
+          ],
+          "bbox": [
+            551.37,
+            402.9,
+            763.49,
+            572.91
+          ],
+          "hits": 178
+        },
+        {
+          "track_id": 44,
+          "class_name": "car",
+          "confidence": 0.8243,
+          "frame_index": 241,
+          "timestamp": 9.64,
+          "point_px": [
+            987.74,
+            559.23
+          ],
+          "bbox": [
+            881.16,
+            396.2,
+            1098.0,
+            560.7
+          ],
+          "hits": 211
+        },
+        {
+          "track_id": 93,
+          "class_name": "car",
+          "confidence": 0.5948,
+          "frame_index": 338,
+          "timestamp": 13.52,
+          "point_px": [
+            679.59,
+            571.91
+          ],
+          "bbox": [
+            566.52,
+            368.46,
+            798.29,
+            575.93
+          ],
+          "hits": 203
+        },
+        {
+          "track_id": 87,
+          "class_name": "car",
+          "confidence": 0.8335,
+          "frame_index": 386,
+          "timestamp": 15.44,
+          "point_px": [
+            1048.68,
+            556.72
+          ],
+          "bbox": [
+            944.76,
+            391.88,
+            1162.26,
+            561.43
+          ],
+          "hits": 275
+        },
+        {
+          "track_id": 112,
+          "class_name": "car",
+          "confidence": 0.5318,
+          "frame_index": 409,
+          "timestamp": 16.36,
+          "point_px": [
+            692.64,
+            571.37
+          ],
+          "bbox": [
+            585.53,
+            376.12,
+            801.33,
+            574.56
+          ],
+          "hits": 217
+        },
+        {
+          "track_id": 215,
+          "class_name": "car",
+          "confidence": 0.8403,
+          "frame_index": 577,
+          "timestamp": 23.08,
+          "point_px": [
+            720.95,
+            570.21
+          ],
+          "bbox": [
+            610.23,
+            402.36,
+            831.68,
+            570.21
+          ],
+          "hits": 198
+        },
+        {
+          "track_id": 197,
+          "class_name": "car",
+          "confidence": 0.655,
+          "frame_index": 600,
+          "timestamp": 24.0,
+          "point_px": [
+            1010.21,
+            558.3
+          ],
+          "bbox": [
+            905.45,
+            396.19,
+            1124.53,
+            562.05
+          ],
+          "hits": 256
+        },
+        {
+          "track_id": 227,
+          "class_name": "car",
+          "confidence": 0.8823,
+          "frame_index": 662,
+          "timestamp": 26.48,
+          "point_px": [
+            1001.9,
+            558.65
+          ],
+          "bbox": [
+            906.7,
+            395.73,
+            1107.54,
+            564.03
+          ],
+          "hits": 245
+        }
+      ],
+      "gt_list": [
+        {
+          "gt_id": "gt01",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.3,
+          "lane": "left",
+          "vehicle_desc": "Red Audi A3 hatchback"
+        },
+        {
+          "gt_id": "gt02",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.88,
+          "lane": "right",
+          "vehicle_desc": "White Vauxhall/Opel Astra hatchback"
+        },
+        {
+          "gt_id": "gt03",
+          "vehicle_class": "car",
+          "approx_time_sec": 1.55,
+          "lane": "left",
+          "vehicle_desc": "Black Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt04",
+          "vehicle_class": "car",
+          "approx_time_sec": 2.3,
+          "lane": "left",
+          "vehicle_desc": "Grey VW hatchback/MPV"
+        },
+        {
+          "gt_id": "gt05",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.05,
+          "lane": "right",
+          "vehicle_desc": "Red Nissan Qashqai crossover"
+        },
+        {
+          "gt_id": "gt06",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.45,
+          "lane": "left",
+          "vehicle_desc": "Black compact MPV/hatchback"
+        },
+        {
+          "gt_id": "gt07",
+          "vehicle_class": "car",
+          "approx_time_sec": 7.1,
+          "lane": "left",
+          "vehicle_desc": "Dark blue/grey VW Golf hatchback"
+        },
+        {
+          "gt_id": "gt08",
+          "vehicle_class": "car",
+          "approx_time_sec": 9.7,
+          "lane": "right",
+          "vehicle_desc": "White BMW 1-series hatchback"
+        },
+        {
+          "gt_id": "gt09",
+          "vehicle_class": "car",
+          "approx_time_sec": 13.6,
+          "lane": "left",
+          "vehicle_desc": "Dark blue Volvo XC90 SUV"
+        },
+        {
+          "gt_id": "gt10",
+          "vehicle_class": "car",
+          "approx_time_sec": 15.4,
+          "lane": "right",
+          "vehicle_desc": "Dark grey/black Citroen DS3 hatchback"
+        },
+        {
+          "gt_id": "gt11",
+          "vehicle_class": "car",
+          "approx_time_sec": 16.65,
+          "lane": "left",
+          "vehicle_desc": "Maroon Suzuki Vitara compact SUV"
+        },
+        {
+          "gt_id": "gt12",
+          "vehicle_class": "car",
+          "approx_time_sec": 23.1,
+          "lane": "left",
+          "vehicle_desc": "Silver Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt13",
+          "vehicle_class": "car",
+          "approx_time_sec": 24.0,
+          "lane": "right",
+          "vehicle_desc": "Silver Peugeot 307/308 hatchback"
+        },
+        {
+          "gt_id": "gt14",
+          "vehicle_class": "car",
+          "approx_time_sec": 26.5,
+          "lane": "right",
+          "vehicle_desc": "Blue VW Polo hatchback"
+        }
+      ],
+      "notes": "Single-variable ablation: imgsz 640 -> 480 (all else baseline). imgsz 720 was considered but skipped to stay within the CPU budget.",
+      "scored_at": "2026-12-23T13:35:31+08:00"
+    }
+  ],
+  "reference_runs": {
+    "reference_main_demo": {
+      "run_id": "reference_main_demo",
+      "run_name": "reference_main_demo",
+      "kind": "reference_video",
+      "spec": {
+        "overrides": {},
+        "variable": "",
+        "value": "",
+        "baseline_value": ""
+      },
+      "model": "yolo11n.pt",
+      "conf": 0.25,
+      "iou": 0.5,
+      "tracker": "bytetrack.yaml",
+      "imgsz": 640,
+      "device": "cpu",
+      "save_video": true,
+      "frames": 750,
+      "duration_sec": 30.0,
+      "processing_sec": 161.878,
+      "processing_fps": 4.63,
+      "wall_sec": 170.43,
+      "output_dir": "outputs/demo",
+      "config_path": "outputs/demo/config.yaml",
+      "config_snapshot": "outputs/demo/config.yaml",
+      "artifacts": {
+        "config_yaml": "config.yaml",
+        "annotated_video": "annotated.mp4",
+        "events_csv": "events.csv",
+        "windows_csv": "windows.csv",
+        "summary_json": "summary.json"
+      },
+      "ignored_events": 0,
+      "gt_total": 14,
+      "pred_total": 14,
+      "metrics": {
+        "tolerance_sec": 2.0,
+        "strict_tolerance_sec": 0.6,
+        "class_aware": {
+          "matched": 13,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "class_agnostic": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_aware_0.6s": {
+          "matched": 13,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "class_agnostic_0.6s": {
+          "matched": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agreement_on_agnostic_matches": 0.9286,
+        "count": {
+          "gt_total": 14,
+          "pred_total": 14,
+          "count_error": 0,
+          "abs_error": 0,
+          "rel_error": 0.0,
+          "rel_error_pct": 0.0,
+          "accuracy_pct": 100.0
+        },
+        "per_class": {
+          "car": {
+            "gt": 14,
+            "pred": 13,
+            "error": -1
+          },
+          "motorcycle": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "bus": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "truck": {
+            "gt": 0,
+            "pred": 1,
+            "error": 1
+          }
+        },
+        "windows": {
+          "gt": [
+            8,
+            3,
+            3
+          ],
+          "pred": [
+            8,
+            3,
+            3
+          ],
+          "summary": [
+            8,
+            3,
+            3
+          ]
+        },
+        "matches_class_aware": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_159_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_3_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_2_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_183_662",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.48,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_4_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_7_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_174_577",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.08,
+            "dt": 0.020000000000003126
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_9_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_56_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_1_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_13_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_79_338",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          }
+        ],
+        "matches_class_agnostic": [
+          {
+            "gt_idx": 12,
+            "pred_idx": 12,
+            "gt_id": "gt13",
+            "pred_key": "track_159_600",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 24.0,
+            "pred_time": 24.0,
+            "dt": 0.0
+          },
+          {
+            "gt_idx": 4,
+            "pred_idx": 4,
+            "gt_id": "gt05",
+            "pred_key": "track_3_76",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.05,
+            "pred_time": 3.04,
+            "dt": 0.009999999999999787
+          },
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_2_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 13,
+            "pred_idx": 13,
+            "gt_id": "gt14",
+            "pred_key": "track_183_662",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 26.5,
+            "pred_time": 26.48,
+            "dt": 0.019999999999999574
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_4_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 6,
+            "pred_idx": 6,
+            "gt_id": "gt07",
+            "pred_key": "track_7_178",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 7.1,
+            "pred_time": 7.12,
+            "dt": 0.020000000000000462
+          },
+          {
+            "gt_idx": 11,
+            "pred_idx": 11,
+            "gt_id": "gt12",
+            "pred_key": "track_174_577",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 23.1,
+            "pred_time": 23.08,
+            "dt": 0.020000000000003126
+          },
+          {
+            "gt_idx": 5,
+            "pred_idx": 5,
+            "gt_id": "gt06",
+            "pred_key": "track_9_87",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 3.45,
+            "pred_time": 3.48,
+            "dt": 0.029999999999999805
+          },
+          {
+            "gt_idx": 9,
+            "pred_idx": 9,
+            "gt_id": "gt10",
+            "pred_key": "track_56_386",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 15.4,
+            "pred_time": 15.44,
+            "dt": 0.03999999999999915
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_1_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          },
+          {
+            "gt_idx": 7,
+            "pred_idx": 7,
+            "gt_id": "gt08",
+            "pred_key": "track_13_241",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 9.7,
+            "pred_time": 9.64,
+            "dt": 0.05999999999999872
+          },
+          {
+            "gt_idx": 8,
+            "pred_idx": 8,
+            "gt_id": "gt09",
+            "pred_key": "track_79_338",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 13.6,
+            "pred_time": 13.52,
+            "dt": 0.08000000000000007
+          },
+          {
+            "gt_idx": 10,
+            "pred_idx": 10,
+            "gt_id": "gt11",
+            "pred_key": "track_86_409",
+            "gt_class": "car",
+            "pred_class": "truck",
+            "gt_time": 16.65,
+            "pred_time": 16.36,
+            "dt": 0.28999999999999915
+          }
+        ],
+        "fn_class_aware": [
+          "gt11"
+        ],
+        "fp_class_aware": [
+          "track_86_409"
+        ],
+        "fn_class_agnostic": [],
+        "fp_class_agnostic": []
+      },
+      "errors": [
+        {
+          "run_id": "reference_main_demo",
+          "run_name": "reference_main_demo",
+          "error_type": "FN",
+          "gt_id": "gt11",
+          "gt_class": "car",
+          "gt_time_sec": 16.65,
+          "pred_track_id": 86,
+          "pred_class": "truck",
+          "pred_time_sec": 16.36,
+          "abs_time_diff_sec": 0.29,
+          "detail": "class mismatch: same vehicle predicted as 'truck' at 16.36s (dt=0.29s)"
+        },
+        {
+          "run_id": "reference_main_demo",
+          "run_name": "reference_main_demo",
+          "error_type": "FP",
+          "gt_id": "gt11",
+          "gt_class": "car",
+          "gt_time_sec": 16.65,
+          "pred_track_id": 86,
+          "pred_class": "truck",
+          "pred_time_sec": 16.36,
+          "abs_time_diff_sec": 0.29,
+          "detail": "class mismatch: GT gt11 is 'car' at 16.65s (dt=0.29s)"
+        }
+      ],
+      "event_list": [
+        {
+          "track_id": 4,
+          "class_name": "car",
+          "confidence": 0.8052,
+          "frame_index": 8,
+          "timestamp": 0.32,
+          "point_px": [
+            643.02,
+            573.42
+          ],
+          "bbox": [
+            541.15,
+            408.89,
+            746.65,
+            574.96
+          ],
+          "hits": 9
+        },
+        {
+          "track_id": 1,
+          "class_name": "car",
+          "confidence": 0.925,
+          "frame_index": 23,
+          "timestamp": 0.92,
+          "point_px": [
+            1009.03,
+            558.35
+          ],
+          "bbox": [
+            901.5,
+            389.45,
+            1125.13,
+            563.56
+          ],
+          "hits": 24
+        },
+        {
+          "track_id": 2,
+          "class_name": "car",
+          "confidence": 0.8235,
+          "frame_index": 39,
+          "timestamp": 1.56,
+          "point_px": [
+            643.52,
+            573.4
+          ],
+          "bbox": [
+            539.12,
+            405.35,
+            750.45,
+            575.37
+          ],
+          "hits": 40
+        },
+        {
+          "track_id": 6,
+          "class_name": "car",
+          "confidence": 0.8075,
+          "frame_index": 58,
+          "timestamp": 2.32,
+          "point_px": [
+            620.83,
+            574.33
+          ],
+          "bbox": [
+            522.98,
+            404.92,
+            723.71,
+            577.9
+          ],
+          "hits": 59
+        },
+        {
+          "track_id": 3,
+          "class_name": "car",
+          "confidence": 0.7422,
+          "frame_index": 76,
+          "timestamp": 3.04,
+          "point_px": [
+            996.54,
+            558.87
+          ],
+          "bbox": [
+            887.8,
+            377.3,
+            1110.79,
+            561.7
+          ],
+          "hits": 76
+        },
+        {
+          "track_id": 9,
+          "class_name": "car",
+          "confidence": 0.5675,
+          "frame_index": 87,
+          "timestamp": 3.48,
+          "point_px": [
+            588.56,
+            575.66
+          ],
+          "bbox": [
+            484.34,
+            393.68,
+            694.23,
+            576.97
+          ],
+          "hits": 88
+        },
+        {
+          "track_id": 7,
+          "class_name": "car",
+          "confidence": 0.7475,
+          "frame_index": 178,
+          "timestamp": 7.12,
+          "point_px": [
+            655.62,
+            572.9
+          ],
+          "bbox": [
+            548.89,
+            402.95,
+            764.2,
+            574.51
+          ],
+          "hits": 176
+        },
+        {
+          "track_id": 13,
+          "class_name": "car",
+          "confidence": 0.7009,
+          "frame_index": 241,
+          "timestamp": 9.64,
+          "point_px": [
+            987.65,
+            559.23
+          ],
+          "bbox": [
+            881.98,
+            396.03,
+            1098.94,
+            561.52
+          ],
+          "hits": 233
+        },
+        {
+          "track_id": 79,
+          "class_name": "car",
+          "confidence": 0.4467,
+          "frame_index": 338,
+          "timestamp": 13.52,
+          "point_px": [
+            680.2,
+            571.89
+          ],
+          "bbox": [
+            566.52,
+            368.57,
+            799.08,
+            576.6
+          ],
+          "hits": 201
+        },
+        {
+          "track_id": 56,
+          "class_name": "car",
+          "confidence": 0.8419,
+          "frame_index": 386,
+          "timestamp": 15.44,
+          "point_px": [
+            1049.73,
+            556.68
+          ],
+          "bbox": [
+            945.75,
+            389.08,
+            1165.02,
+            561.46
+          ],
+          "hits": 275
+        },
+        {
+          "track_id": 86,
+          "class_name": "truck",
+          "confidence": 0.5265,
+          "frame_index": 409,
+          "timestamp": 16.36,
+          "point_px": [
+            692.84,
+            571.37
+          ],
+          "bbox": [
+            586.14,
+            377.79,
+            801.06,
+            575.29
+          ],
+          "hits": 245
+        },
+        {
+          "track_id": 174,
+          "class_name": "car",
+          "confidence": 0.85,
+          "frame_index": 577,
+          "timestamp": 23.08,
+          "point_px": [
+            720.66,
+            570.22
+          ],
+          "bbox": [
+            610.8,
+            402.85,
+            830.8,
+            570.34
+          ],
+          "hits": 206
+        },
+        {
+          "track_id": 159,
+          "class_name": "car",
+          "confidence": 0.7852,
+          "frame_index": 600,
+          "timestamp": 24.0,
+          "point_px": [
+            1009.48,
+            558.33
+          ],
+          "bbox": [
+            905.36,
+            398.2,
+            1123.96,
+            563.66
+          ],
+          "hits": 259
+        },
+        {
+          "track_id": 183,
+          "class_name": "car",
+          "confidence": 0.8866,
+          "frame_index": 662,
+          "timestamp": 26.48,
+          "point_px": [
+            1000.79,
+            558.69
+          ],
+          "bbox": [
+            905.58,
+            395.77,
+            1106.34,
+            564.88
+          ],
+          "hits": 264
+        }
+      ],
+      "gt_list": [
+        {
+          "gt_id": "gt01",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.3,
+          "lane": "left",
+          "vehicle_desc": "Red Audi A3 hatchback"
+        },
+        {
+          "gt_id": "gt02",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.88,
+          "lane": "right",
+          "vehicle_desc": "White Vauxhall/Opel Astra hatchback"
+        },
+        {
+          "gt_id": "gt03",
+          "vehicle_class": "car",
+          "approx_time_sec": 1.55,
+          "lane": "left",
+          "vehicle_desc": "Black Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt04",
+          "vehicle_class": "car",
+          "approx_time_sec": 2.3,
+          "lane": "left",
+          "vehicle_desc": "Grey VW hatchback/MPV"
+        },
+        {
+          "gt_id": "gt05",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.05,
+          "lane": "right",
+          "vehicle_desc": "Red Nissan Qashqai crossover"
+        },
+        {
+          "gt_id": "gt06",
+          "vehicle_class": "car",
+          "approx_time_sec": 3.45,
+          "lane": "left",
+          "vehicle_desc": "Black compact MPV/hatchback"
+        },
+        {
+          "gt_id": "gt07",
+          "vehicle_class": "car",
+          "approx_time_sec": 7.1,
+          "lane": "left",
+          "vehicle_desc": "Dark blue/grey VW Golf hatchback"
+        },
+        {
+          "gt_id": "gt08",
+          "vehicle_class": "car",
+          "approx_time_sec": 9.7,
+          "lane": "right",
+          "vehicle_desc": "White BMW 1-series hatchback"
+        },
+        {
+          "gt_id": "gt09",
+          "vehicle_class": "car",
+          "approx_time_sec": 13.6,
+          "lane": "left",
+          "vehicle_desc": "Dark blue Volvo XC90 SUV"
+        },
+        {
+          "gt_id": "gt10",
+          "vehicle_class": "car",
+          "approx_time_sec": 15.4,
+          "lane": "right",
+          "vehicle_desc": "Dark grey/black Citroen DS3 hatchback"
+        },
+        {
+          "gt_id": "gt11",
+          "vehicle_class": "car",
+          "approx_time_sec": 16.65,
+          "lane": "left",
+          "vehicle_desc": "Maroon Suzuki Vitara compact SUV"
+        },
+        {
+          "gt_id": "gt12",
+          "vehicle_class": "car",
+          "approx_time_sec": 23.1,
+          "lane": "left",
+          "vehicle_desc": "Silver Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt13",
+          "vehicle_class": "car",
+          "approx_time_sec": 24.0,
+          "lane": "right",
+          "vehicle_desc": "Silver Peugeot 307/308 hatchback"
+        },
+        {
+          "gt_id": "gt14",
+          "vehicle_class": "car",
+          "approx_time_sec": 26.5,
+          "lane": "right",
+          "vehicle_desc": "Blue VW Polo hatchback"
+        }
+      ],
+      "notes": "Lead's main demo run with annotated video enabled (save_video=true); used as the baseline + annotated-video reference; not part of the six-run no-video ablation.",
+      "scored_at": "2026-12-23T13:20:06+08:00"
+    },
+    "sanity": {
+      "run_id": "sanity_smoke",
+      "run_name": "sanity_smoke",
+      "kind": "sanity",
+      "spec": {
+        "overrides": {},
+        "variable": "",
+        "value": "",
+        "baseline_value": ""
+      },
+      "model": "yolo11n.pt",
+      "conf": 0.25,
+      "iou": 0.5,
+      "tracker": "bytetrack.yaml",
+      "imgsz": 640,
+      "device": "cpu",
+      "save_video": false,
+      "frames": 75,
+      "duration_sec": 3.0,
+      "processing_sec": 10.259,
+      "processing_fps": 7.31,
+      "wall_sec": 18.298,
+      "output_dir": "outputs/eval/sanity",
+      "config_path": "configs/highway_demo.yaml",
+      "config_snapshot": "outputs/eval/sanity/config.yaml",
+      "artifacts": {
+        "config_yaml": "config.yaml",
+        "events_csv": "events.csv",
+        "windows_csv": "windows.csv",
+        "summary_json": "summary.json"
+      },
+      "ignored_events": 0,
+      "gt_total": 4,
+      "pred_total": 4,
+      "metrics": {
+        "tolerance_sec": 2.0,
+        "strict_tolerance_sec": 0.6,
+        "class_aware": {
+          "matched": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agnostic": {
+          "matched": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_aware_0.6s": {
+          "matched": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agnostic_0.6s": {
+          "matched": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "class_agreement_on_agnostic_matches": 1.0,
+        "count": {
+          "gt_total": 4,
+          "pred_total": 4,
+          "count_error": 0,
+          "abs_error": 0,
+          "rel_error": 0.0,
+          "rel_error_pct": 0.0,
+          "accuracy_pct": 100.0
+        },
+        "per_class": {
+          "car": {
+            "gt": 4,
+            "pred": 4,
+            "error": 0
+          },
+          "motorcycle": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "bus": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          },
+          "truck": {
+            "gt": 0,
+            "pred": 0,
+            "error": 0
+          }
+        },
+        "windows": {
+          "gt": [
+            4
+          ],
+          "pred": [
+            4
+          ],
+          "summary": [
+            4
+          ]
+        },
+        "matches_class_aware": [
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_3_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_5_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_1_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          }
+        ],
+        "matches_class_agnostic": [
+          {
+            "gt_idx": 2,
+            "pred_idx": 2,
+            "gt_id": "gt03",
+            "pred_key": "track_3_39",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 1.55,
+            "pred_time": 1.56,
+            "dt": 0.010000000000000009
+          },
+          {
+            "gt_idx": 0,
+            "pred_idx": 0,
+            "gt_id": "gt01",
+            "pred_key": "track_5_8",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.3,
+            "pred_time": 0.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 3,
+            "pred_idx": 3,
+            "gt_id": "gt04",
+            "pred_key": "track_6_58",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 2.3,
+            "pred_time": 2.32,
+            "dt": 0.020000000000000018
+          },
+          {
+            "gt_idx": 1,
+            "pred_idx": 1,
+            "gt_id": "gt02",
+            "pred_key": "track_1_23",
+            "gt_class": "car",
+            "pred_class": "car",
+            "gt_time": 0.88,
+            "pred_time": 0.92,
+            "dt": 0.040000000000000036
+          }
+        ],
+        "fn_class_aware": [],
+        "fp_class_aware": [],
+        "fn_class_agnostic": [],
+        "fp_class_agnostic": []
+      },
+      "errors": [],
+      "event_list": [
+        {
+          "track_id": 5,
+          "class_name": "car",
+          "confidence": 0.7828,
+          "frame_index": 8,
+          "timestamp": 0.32,
+          "point_px": [
+            643.71,
+            573.39
+          ],
+          "bbox": [
+            541.94,
+            408.53,
+            747.81,
+            575.26
+          ],
+          "hits": 9
+        },
+        {
+          "track_id": 1,
+          "class_name": "car",
+          "confidence": 0.9253,
+          "frame_index": 23,
+          "timestamp": 0.92,
+          "point_px": [
+            1008.7,
+            558.37
+          ],
+          "bbox": [
+            900.88,
+            389.15,
+            1125.22,
+            563.85
+          ],
+          "hits": 24
+        },
+        {
+          "track_id": 3,
+          "class_name": "car",
+          "confidence": 0.8228,
+          "frame_index": 39,
+          "timestamp": 1.56,
+          "point_px": [
+            643.33,
+            573.4
+          ],
+          "bbox": [
+            538.9,
+            404.86,
+            750.46,
+            575.56
+          ],
+          "hits": 40
+        },
+        {
+          "track_id": 6,
+          "class_name": "car",
+          "confidence": 0.7926,
+          "frame_index": 58,
+          "timestamp": 2.32,
+          "point_px": [
+            620.48,
+            574.34
+          ],
+          "bbox": [
+            523.41,
+            404.77,
+            723.66,
+            579.01
+          ],
+          "hits": 59
+        }
+      ],
+      "gt_list": [
+        {
+          "gt_id": "gt01",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.3,
+          "lane": "left",
+          "vehicle_desc": "Red Audi A3 hatchback"
+        },
+        {
+          "gt_id": "gt02",
+          "vehicle_class": "car",
+          "approx_time_sec": 0.88,
+          "lane": "right",
+          "vehicle_desc": "White Vauxhall/Opel Astra hatchback"
+        },
+        {
+          "gt_id": "gt03",
+          "vehicle_class": "car",
+          "approx_time_sec": 1.55,
+          "lane": "left",
+          "vehicle_desc": "Black Audi A4 sedan"
+        },
+        {
+          "gt_id": "gt04",
+          "vehicle_class": "car",
+          "approx_time_sec": 2.3,
+          "lane": "left",
+          "vehicle_desc": "Grey VW hatchback/MPV"
+        }
+      ],
+      "notes": "Smoke test on the first 3s of data/demo/highway_demo.mp4 with the baseline config; GT filtered to t<3s (not part of results.csv).",
+      "scored_at": "2026-12-23T13:20:34+08:00"
+    }
+  },
+  "history": [],
+  "gt": {
+    "path": "docs/evaluation/ground_truth.csv",
+    "sha256": "092f581fdcbefac1257ae213083ebc19ce196e7cbdb924ce8fff9f787c281a10",
+    "written_at": "2026-12-23T13:17:19+08:00",
+    "total": 14,
+    "by_class": {
+      "car": 14,
+      "motorcycle": 0,
+      "bus": 0,
+      "truck": 0
+    }
+  },
+  "protocol": {
+    "line_name": "mainline",
+    "direction": "forward",
+    "tolerance_sec": 2.0,
+    "strict_tolerance_sec": 0.6,
+    "matching": "greedy nearest-time one-to-one; candidates sorted by (|dt|, gt_time, pred_time); class-aware = same class required; class-agnostic = class ignored (diagnostic)",
+    "count_metric": "pred_total - gt_total (primary); class-aware FN/FP for event-level analysis",
+    "duration_sec": 30.0,
+    "gt": "manual, independent; see docs/evaluation/README.md"
+  },
+  "summary": {
+    "baseline": {
+      "run_id": "20261223-132402_baseline",
+      "pred_total": 14,
+      "gt_total": 14,
+      "count_error": 0,
+      "count_accuracy_pct": 100.0,
+      "class_aware_matched": 13,
+      "class_aware_fp": 1,
+      "class_aware_fn": 1,
+      "class_agnostic_matched": 14,
+      "processing_fps": 7.56,
+      "processing_sec": 99.195
+    },
+    "best_ablation": {
+      "run_name": "imgsz_480",
+      "criterion": "class_aware matched desc, abs count error asc, processing_fps desc",
+      "class_aware_matched": 14,
+      "abs_error": 0,
+      "processing_fps": 9.95
+    },
+    "ablation_runs": [
+      {
+        "run_name": "yolo11s",
+        "variable": "model",
+        "value": "yolo11s.pt",
+        "pred_total": 14,
+        "abs_error": 0,
+        "class_aware_matched": 14,
+        "class_aware_fp": 0,
+        "class_aware_fn": 0,
+        "processing_fps": 4.64
+      },
+      {
+        "run_name": "conf_0.15",
+        "variable": "conf",
+        "value": 0.15,
+        "pred_total": 14,
+        "abs_error": 0,
+        "class_aware_matched": 13,
+        "class_aware_fp": 1,
+        "class_aware_fn": 1,
+        "processing_fps": 6.65
+      },
+      {
+        "run_name": "conf_0.40",
+        "variable": "conf",
+        "value": 0.4,
+        "pred_total": 14,
+        "abs_error": 0,
+        "class_aware_matched": 12,
+        "class_aware_fp": 2,
+        "class_aware_fn": 2,
+        "processing_fps": 7.13
+      },
+      {
+        "run_name": "botsort",
+        "variable": "tracker",
+        "value": "botsort.yaml",
+        "pred_total": 14,
+        "abs_error": 0,
+        "class_aware_matched": 13,
+        "class_aware_fp": 1,
+        "class_aware_fn": 1,
+        "processing_fps": 6.01
+      },
+      {
+        "run_name": "imgsz_480",
+        "variable": "imgsz",
+        "value": 480,
+        "pred_total": 14,
+        "abs_error": 0,
+        "class_aware_matched": 14,
+        "class_aware_fp": 0,
+        "class_aware_fn": 0,
+        "processing_fps": 9.95
+      }
+    ],
+    "notes": [
+      "All six runs use save_video=false on CPU, sequentially, on the same 30 s clip and line/ROI; FPS excludes annotated-video encoding.",
+      "Reference main demo (outputs/demo) was run by the Lead with annotated video enabled; it is included in results.csv as kind=reference_video and is not part of the six-run ablation.",
+      "Strict class-aware matching requires the same class within tolerance; the Suzuki Vitara at ~16.65 s is labeled car in GT but predicted truck by yolo11n, which produces 1 FN + 1 FP while the total count is correct."
+    ]
+  },
+  "generated_at": "2026-12-23T13:35:37+08:00",
+  "file_sha256": {
+    "ground_truth": "092f581fdcbefac1257ae213083ebc19ce196e7cbdb924ce8fff9f787c281a10",
+    "base_config": "053d4a2767cc75e8c0756b3dd1e5167f7a5817daa4483945a34bc8594b13dd98",
+    "highway_demo": "f129deb1b56d2732b97492154ed903e0611e582933a300f8d3d229ed9d221d63"
+  },
+  "outputs": {
+    "results_csv": "docs/evaluation/results.csv",
+    "ablation_csv": "docs/evaluation/ablation.csv",
+    "errors_csv": "docs/evaluation/errors.csv",
+    "metrics_json": "docs/evaluation/metrics.json"
+  },
+  "reference_order": [
+    "reference_main_demo"
+  ],
+  "clip": {
+    "path": "data/demo/highway_demo.mp4",
+    "resolution": "1280x720",
+    "fps": 25.0,
+    "frames": 750,
+    "duration_sec": 30.0,
+    "config": "configs/highway_demo.yaml"
+  }
+}
